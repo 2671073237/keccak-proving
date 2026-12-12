@@ -15,6 +15,23 @@
       "title": "leanVM's challenge field is a field: y^2 + x y + 1 has no root over GF(2^64), so pr-330's E::inv inverts with no anisotropy hypothesis",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "262",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "262",
+        "problem": "keccak-proving",
+        "returned_points": "2",
+        "total_award_budgets": "124925",
+        "total_awarded": "123915",
+        "total_impact_points": "5243",
+        "total_initial_points": "118672",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18417",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-319-ab0be18cc382-c771164bb3bf",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-755-595fc80eb802-732ee94c1b21.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:14:17.783Z",
+      "updatedAt": "2026-12-12T23:14:22.756Z",
       "commentId": 7661498551,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-751-164a3d3a2b6f-46c974615116",
