@@ -15,6 +15,23 @@
       "title": "Chi readout on an affine family of states: exactly |L|(1+k+choose k 2) AND gates for unknown differences, |L| for known",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "75",
+        "points": "400",
+        "problem": "keccak-proving",
+        "returned_points": "65",
+        "total_award_budgets": "125250",
+        "total_awarded": "124240",
+        "total_impact_points": "5243",
+        "total_initial_points": "118997",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18482",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-751-164a3d3a2b6f-46c974615116.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:18:21.906Z",
+      "updatedAt": "2026-12-12T23:18:26.142Z",
       "commentId": 7661588407,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-759-f92a2817cdb6-eca6756e5cbe",
