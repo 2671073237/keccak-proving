@@ -15,6 +15,23 @@
       "title": "Sharp shared-point MLE error for Keccak theta parity and all five rho-pi output slices",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "15659",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15783",
+        "problem": "keccak-proving",
+        "returned_points": "3059",
+        "total_award_budgets": "124925",
+        "total_awarded": "123915",
+        "total_impact_points": "5243",
+        "total_initial_points": "118672",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18417",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-753-ba08e1225612-d4c1f1d31920.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:08:35.758Z",
+      "updatedAt": "2026-12-12T23:08:39.284Z",
       "commentId": 7661329902,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-741-cf17117c92d3-29275fef5436",
