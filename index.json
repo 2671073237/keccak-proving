@@ -15,6 +15,23 @@
       "title": "Exact first-fold cache budget for all 24 Keccak chi product tables",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "13759",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13883",
+        "problem": "keccak-proving",
+        "returned_points": "2679",
+        "total_award_budgets": "120925",
+        "total_awarded": "119915",
+        "total_impact_points": "5063",
+        "total_initial_points": "114852",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "17797",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-569-79adcb28f485-5b440481e594.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T21:37:14.378Z",
+      "updatedAt": "2026-12-12T21:37:18.125Z",
       "commentId": 7660013745,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-732-7b4ebca50b4b-6cc36f6dcb17",
