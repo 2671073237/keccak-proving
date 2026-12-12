@@ -15,13 +15,30 @@
       "title": "Exact deterministic communication complexity 508 bits for a Keccak chi layer across a column partition",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1930",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1930",
+        "problem": "keccak-proving",
+        "returned_points": "290",
+        "total_award_budgets": "124700",
+        "total_awarded": "123510",
+        "total_impact_points": "5063",
+        "total_initial_points": "118447",
+        "total_note_points": "10575",
+        "total_reserved_points": "1190",
+        "total_returned_points": "18372",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-747-23f0e1d23cc9-39b4c909822d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:03:46.090Z",
+      "updatedAt": "2026-12-12T23:03:51.526Z",
       "commentId": 7661097822,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-741-cf17117c92d3-29275fef5436",
