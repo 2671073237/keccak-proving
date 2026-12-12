@@ -15,6 +15,23 @@
       "title": "Committed-trace zerocheck over EthLib's full Keccak permutation: exact adaptive soundness, (q - 1)^16 (q - 3)^16 rejecting tapes of q^32, attained",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "472",
+        "initial_points": "8625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9097",
+        "problem": "keccak-proving",
+        "returned_points": "2165",
+        "total_award_budgets": "123250",
+        "total_awarded": "122240",
+        "total_impact_points": "5063",
+        "total_initial_points": "117177",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18262",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-735-d636b0145905-3ef832c5a461.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T22:19:37.019Z",
+      "updatedAt": "2026-12-12T22:19:40.536Z",
       "commentId": 7660765160,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-737-2d2b8f2b258a-6fa609359a02",
