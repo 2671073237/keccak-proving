@@ -19,8 +19,9 @@
       "dependencies": [],
       "report": "reports/pr-739-e589e8867744-fab6fe707121.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T22:05:43.552Z",
+      "updatedAt": "2026-12-12T22:05:51.586Z",
       "commentId": 7660567309,
+      "creditDueAt": 1797113183085,
       "needsResume": true
     },
     {
