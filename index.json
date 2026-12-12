@@ -36,13 +36,13 @@
       "initialPaid": "720",
       "impactReserve": "180",
       "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-741-cf17117c92d3-29275fef5436",
-        "status": "provisional",
+        "status": "settled",
         "budget": 180,
         "band_points": 60,
-        "paid_points": "0",
+        "paid_points": "180",
         "returned_points": "0",
         "allocations": [
           {
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-741-cf17117c92d3-29275fef5436.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:08:00.371Z",
+      "updatedAt": "2026-12-12T23:08:05.028Z",
       "commentId": 7661085042,
       "needsResume": true
     },
