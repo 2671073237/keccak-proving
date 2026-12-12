@@ -15,6 +15,23 @@
       "title": "Exact erasure-resilient checkpoint width for all 24 Keccak GKR rounds",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "14409",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14533",
+        "problem": "keccak-proving",
+        "returned_points": "2809",
+        "total_award_budgets": "121575",
+        "total_awarded": "120565",
+        "total_impact_points": "5063",
+        "total_initial_points": "115502",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "17927",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-566-30a6c9881e16-84725470596e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T21:49:40.918Z",
+      "updatedAt": "2026-12-12T21:49:44.720Z",
       "commentId": 7660348115,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-738-00563b3b4689-62bb96302c13",
