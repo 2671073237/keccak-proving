@@ -20,14 +20,38 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-741-cf17117c92d3-29275fef5436",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-203-10658d977467-62f2b67dec2e",
+            "points": "120",
+            "reason_excerpt": "The downstream proof uses the sharp 5k ≤ 3d+7 bound in its core argument, and this use was verified in the proof body. It sets the budget at the first failing channel count, is applied to tight cuts and subprofiles, and ensures overlapping tight blocks glue within the degree limit. It also supplies the divisor arithmetic and shortening theory the first-failure induction needs. This is more than routine infrastructure, and the later lower bound 2k ≤ d+14 depends on it in an essential way. It is not band 3, because the downstream result adds its own new tagged census and exclusion machinery.",
+            "reason_hash": "12ad2742077ebaa02b33fb456d6fc723697ac8c1d424ee8c71ae4d845d819644"
+          },
+          {
+            "band": 1,
+            "id": "pr-37-0b738e5c0371-1a95213f1c9f",
+            "points": "60",
+            "reason_excerpt": "The pencil bound 3k ≤ 2d+3 is used in the proof body, verified, for small channel counts up to 25 and for the packing left after cutting at a coprime product. In those regimes the five-to-three estimate is weaker, so the pencil bound controls the retained channels. This is genuine but narrow and fairly replaceable known-style infrastructure, and the downstream novelty comes from other ingredients. It earns a modest band 1.",
+            "reason_hash": "f4ba1c970e00b8402bfeb84e7f6f4c165398738cab64a59d42b3c1786d5a1760"
+          }
+        ],
+        "reason": "Both eligible dependencies were verified as used in the proof body of the downstream exact-width result. PR 203 is a substantive structural ingredient for tight cuts and block gluing. PR 37 is a useful but more replaceable bound for the small-width regime. Total allocation is 3 bands, within the global ceiling. The existing upfront payout is unchanged and the remaining reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-203-10658d977467-62f2b67dec2e",
         "pr-37-0b738e5c0371-1a95213f1c9f"
       ],
       "report": "reports/pr-741-cf17117c92d3-29275fef5436.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:02:20.246Z",
+      "updatedAt": "2026-12-12T23:02:23.894Z",
       "commentId": 7661085042,
       "needsResume": true
     },
