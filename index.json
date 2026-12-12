@@ -23,13 +23,13 @@
         "points": "3552",
         "problem": "keccak-proving",
         "returned_points": "352",
-        "total_award_budgets": "124700",
-        "total_awarded": "123510",
-        "total_impact_points": "5063",
-        "total_initial_points": "118447",
+        "total_award_budgets": "124925",
+        "total_awarded": "123915",
+        "total_impact_points": "5243",
+        "total_initial_points": "118672",
         "total_note_points": "10575",
-        "total_reserved_points": "1190",
-        "total_returned_points": "18372",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18417",
         "transferable": false
       },
       "awardBudget": "900",
@@ -68,9 +68,9 @@
       ],
       "report": "reports/pr-741-cf17117c92d3-29275fef5436.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T23:08:05.028Z",
+      "updatedAt": "2026-12-12T23:08:09.759Z",
       "commentId": 7661085042,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-755-595fc80eb802-732ee94c1b21",
