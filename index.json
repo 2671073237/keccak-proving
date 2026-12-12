@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-732-7b4ebca50b4b-6cc36f6dcb17",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-273-c45483b3c4b4-d7b87b5e047d",
+            "points": "21",
+            "reason_excerpt": "Useful, replaceable known infrastructure: the pinned tables, entry bounds, polynomial recovery law and degree bound are used to construct the concrete packing. In particular, the projection-entry bound makes the unbounded table projection agree with the 47-coefficient projection, and recover supplies the packing's product law. Replacement would require re-establishing these table facts. Since the RMFE facts were already known upstream, this merits infrastructure impact, not discovery credit.",
+            "reason_hash": "4eab1d0d3d463d5d03419dff312c9d5f8a959015a8d593b40b53d4350b648d3f"
+          },
+          {
+            "band": 2,
+            "id": "pr-364-2eb36f1d197f-3d1899742721",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the bounded dependency excerpt states 24-round completeness and full-history adaptive soundness with an explicit degree-dependent bound. The downstream proof applies that theorem to the constructed packing at D = 23, obtaining completeness and the bound 24*(3*m+81) without a packing hypothesis. This supplies the entire soundness component, not merely definitions or a citation; replacing it would require a comparable multi-round theorem.",
+            "reason_hash": "e759a0dd57d86f92d68f9ed36f619881a5624705d727c9b532591b0edca77c2c"
+          }
+        ],
+        "reason": "The two dependencies provide distinct mathematical inputs to a genuine bridge: concrete RMFE packing facts and an abstract multi-round GKR theorem. The supplied proof shows meaningful use of both, with no demonstrated circular attribution, artificial splitting or duplicate award for shared ancestors. Three bands allocate 63 points from the existing 65-point reserve; the remaining 2 return to the downstream contributor. The upfront payout is unchanged, and no additional points or recursive attribution are created."
+      },
       "dependencies": [
         "pr-273-c45483b3c4b4-d7b87b5e047d",
         "pr-364-2eb36f1d197f-3d1899742721"
       ],
       "report": "reports/pr-732-7b4ebca50b4b-6cc36f6dcb17.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49022996818",
-      "updatedAt": "2026-12-12T21:31:03.632Z",
+      "updatedAt": "2026-12-12T21:31:07.369Z",
       "commentId": 7659643028,
       "needsResume": true
     },
