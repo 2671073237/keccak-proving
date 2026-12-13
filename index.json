@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "id": "pr-835-29ba3ba55a77-9ccb2ef09a01",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 835,
-      "head": "29ba3ba55a773fc805863b7fc6014288083b53d3",
-      "wallet": "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #835",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-835-29ba3ba55a77-9ccb2ef09a01.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49111366675",
-      "updatedAt": "2026-12-13T13:02:43.183Z",
-      "commentId": 7672422966,
-      "needsResume": true
-    },
-    {
       "id": "pr-834-7bdce22f2fa6-507e754ca55f",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -41,10 +20,31 @@
         "pr-49-d9596e6f68b4-94676f5ceb8d"
       ],
       "report": "reports/pr-834-7bdce22f2fa6-507e754ca55f.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49111366675",
-      "updatedAt": "2026-12-13T13:02:08.687Z",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49112762496",
+      "updatedAt": "2026-12-13T13:04:32.197Z",
       "commentId": 7669332444,
       "creditDueAt": 1797166956606,
+      "needsResume": true
+    },
+    {
+      "id": "pr-835-29ba3ba55a77-9ccb2ef09a01",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 835,
+      "head": "29ba3ba55a773fc805863b7fc6014288083b53d3",
+      "wallet": "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "title": "Submission PR #835",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-835-29ba3ba55a77-9ccb2ef09a01.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49111366675",
+      "updatedAt": "2026-12-13T13:02:43.183Z",
+      "commentId": 7672422966,
       "needsResume": true
     },
     {
