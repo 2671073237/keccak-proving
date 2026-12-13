@@ -15,6 +15,23 @@
       "title": "Exact delimited-suffix domain-separation frontier for Keccak: injective at every rate iff the suffix set is suffix-free",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2175",
+        "problem": "keccak-proving",
+        "returned_points": "375",
+        "total_award_budgets": "145925",
+        "total_awarded": "144915",
+        "total_impact_points": "5347",
+        "total_initial_points": "139568",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22513",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-915-d493c8678523-cb87f5065d8a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T20:15:36.915Z",
+      "updatedAt": "2026-12-13T20:15:41.737Z",
       "commentId": 7679296819,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-868-e70dc56d9648-2f9846c913fa",
