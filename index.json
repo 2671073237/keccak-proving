@@ -15,6 +15,23 @@
       "title": "Sharp leading cost of asymmetric binary polynomial packing: k log₂ k even with subpolynomial spare width",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "3947",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4027",
+        "problem": "keccak-proving",
+        "returned_points": "447",
+        "total_award_budgets": "127925",
+        "total_awarded": "126915",
+        "total_impact_points": "5243",
+        "total_initial_points": "121672",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19017",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-800-a7fee4241bc2-7e655a9d3202.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T02:28:24.928Z",
+      "updatedAt": "2026-12-13T02:28:28.793Z",
       "commentId": 7664133484,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-784-cc82163f63ca-8139f0869faf",
