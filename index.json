@@ -15,6 +15,23 @@
       "title": "Rate restriction does not reduce 3-round Keccak degree: exactly 8 all masks (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "650",
+        "problem": "keccak-proving",
+        "returned_points": "130",
+        "total_award_budgets": "126750",
+        "total_awarded": "125740",
+        "total_impact_points": "5243",
+        "total_initial_points": "120497",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18782",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-752-191b0fd3abc2-1a2b56288734.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49023542982",
-      "updatedAt": "2026-12-13T00:54:24.637Z",
+      "updatedAt": "2026-12-13T00:54:28.919Z",
       "commentId": 7662711855,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-764-ba1eabe0dddd-90a412f9f0c3",
