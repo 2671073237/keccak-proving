@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "pr-827-95c924b74d95-c8f671d46539",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 827,
+      "head": "95c924b74d954852aa92513e4093a83f0049500e",
+      "wallet": "0xcB1A445AA68D7e0EBDf8CcC03afaABb27162Ff26",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "title": "Submission PR #827",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-827-95c924b74d95-c8f671d46539.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49092009022",
+      "updatedAt": "2026-12-13T09:50:07.333Z",
+      "commentId": 7668830949,
+      "needsResume": true
+    },
+    {
       "id": "pr-826-c0db16192456-fbc108945562",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -19,27 +40,6 @@
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49091983805",
       "updatedAt": "2026-12-13T09:49:35.993Z",
       "commentId": 7668618923,
-      "needsResume": true
-    },
-    {
-      "id": "pr-827-95c924b74d95-c8f671d46539",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 827,
-      "head": "95c924b74d954852aa92513e4093a83f0049500e",
-      "wallet": "0xcB1A445AA68D7e0EBDf8CcC03afaABb27162Ff26",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #827",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-827-95c924b74d95-c8f671d46539.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49091619848",
-      "updatedAt": "2026-12-13T09:19:35.977Z",
-      "commentId": 7668830949,
       "needsResume": true
     },
     {
