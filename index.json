@@ -15,6 +15,23 @@
       "title": "When two Keccak faults are safer than one: exact shared-weight iota and state-link error across 24 transitions",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "17834",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17958",
+        "problem": "keccak-proving",
+        "returned_points": "3494",
+        "total_award_budgets": "130925",
+        "total_awarded": "129915",
+        "total_impact_points": "5305",
+        "total_initial_points": "124610",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19555",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-756-4d5837bb271c-306e2761c651.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49073699309",
-      "updatedAt": "2026-12-13T05:55:01.108Z",
+      "updatedAt": "2026-12-13T05:55:04.937Z",
       "commentId": 7666635166,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-811-35843a2c981b-ed2f5d96cfd7",
