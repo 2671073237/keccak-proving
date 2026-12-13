@@ -15,6 +15,23 @@
       "title": "Exact challenge set where line folding of two Boolean chi rows commutes with the multilinear chi gate: {0,1}, {0,1,1/2}, or all of K",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4264",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4264",
+        "problem": "keccak-proving",
+        "returned_points": "784",
+        "total_award_budgets": "140500",
+        "total_awarded": "139490",
+        "total_impact_points": "5347",
+        "total_initial_points": "134143",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21428",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-857-208e5e2848fd-b46912d0ceb5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T15:53:13.534Z",
+      "updatedAt": "2026-12-13T15:53:17.421Z",
       "commentId": 7674841355,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-862-185800f9ad13-e87f17e9d73a",
