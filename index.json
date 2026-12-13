@@ -15,13 +15,30 @@
       "title": "Exact EthLib Keccak lane read/write frontier: laneAt and bytesOfLane are two-sided inverses",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2175",
+        "problem": "keccak-proving",
+        "returned_points": "375",
+        "total_award_budgets": "147825",
+        "total_awarded": "146815",
+        "total_impact_points": "5347",
+        "total_initial_points": "141468",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22893",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-941-5e85907e25f5-5f14ad0f4c84.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T22:39:09.329Z",
+      "updatedAt": "2026-12-13T22:39:13.955Z",
       "commentId": 7680717143,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-951-f27d5559c7f6-15a46c10ffd2",
