@@ -15,13 +15,30 @@
       "title": "Exact instance-padding frontier for grouped Keccak GKR witness tables: optimal group sizes are exactly the power-of-two divisors of the batch",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "138550",
+        "total_awarded": "137540",
+        "total_impact_points": "5347",
+        "total_initial_points": "132193",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21038",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-838-53acd0e89d32-aee9e60120b0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49121483032",
-      "updatedAt": "2026-12-13T14:48:44.284Z",
+      "updatedAt": "2026-12-13T14:48:49.103Z",
       "commentId": 7673764186,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-823-9c46c7d0309f-cc50b82efc89",
