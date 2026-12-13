@@ -15,6 +15,23 @@
       "title": "Sample bounds for full Keccak-f[1600] rank proofs of 1,621 ANDs with ordinary and weighted degree",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "650",
+        "problem": "keccak-proving",
+        "returned_points": "130",
+        "total_award_budgets": "137750",
+        "total_awarded": "136740",
+        "total_impact_points": "5347",
+        "total_initial_points": "131393",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20878",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-855-094d3f1fa01f-d29b019cfcd8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49117926424",
-      "updatedAt": "2026-12-13T13:59:23.299Z",
+      "updatedAt": "2026-12-13T13:59:27.610Z",
       "commentId": 7672531871,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-837-2d3fdae32b2e-f0d830eefc77",
