@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Direct forward permutation queries collapse the two-call Keccak-256 construction-only boundary by an exact factor 2^1600-1",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-863-3806090b67a5-586d2669c898.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T16:21:43.678Z",
+      "updatedAt": "2026-12-13T16:21:46.823Z",
       "commentId": 7675384254,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-652-e474f9cad4de-9704ef617b49",
