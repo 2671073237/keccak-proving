@@ -15,6 +15,23 @@
       "title": "Private-length pad10*1 selector validity defect: invalid selectors prove a strictly longer message",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "134300",
+        "total_awarded": "133290",
+        "total_impact_points": "5305",
+        "total_initial_points": "127985",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20230",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-829-932257f7e58f-edfcdb50a478.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49100799511",
-      "updatedAt": "2026-12-13T10:58:57.935Z",
+      "updatedAt": "2026-12-13T10:59:02.192Z",
       "commentId": 7668298978,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-826-c0db16192456-fbc108945562",
