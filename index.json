@@ -15,13 +15,30 @@
       "title": "Prove 24-round Keccak padding trace and sparse absorption XOR bound",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "7159",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7298",
+        "problem": "keccak-proving",
+        "returned_points": "1119",
+        "total_award_budgets": "138075",
+        "total_awarded": "137065",
+        "total_impact_points": "5347",
+        "total_initial_points": "131718",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20943",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-846-6226823f7555-c7548acc55d5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49120271350",
-      "updatedAt": "2026-12-13T14:22:38.994Z",
+      "updatedAt": "2026-12-13T14:22:45.118Z",
       "commentId": 7671327986,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-758-05e313f64e05-77124488fe91",
