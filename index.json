@@ -11,15 +11,15 @@
       "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
       "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
       "title": "Submission PR #904",
-      "status": "verifying",
+      "status": "invalid",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-904-8f4919d4b793-da27b484217a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T18:27:35.988Z",
+      "updatedAt": "2026-12-13T18:27:42.876Z",
       "commentId": 7677644055,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-805-e351b3ef3a62-3560e314a428",
