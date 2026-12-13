@@ -15,13 +15,30 @@
       "title": "Exact differential spectrum and avalanche weight census of the Keccak chi row by input-difference weight",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "145775",
+        "total_awarded": "144765",
+        "total_impact_points": "5347",
+        "total_initial_points": "139418",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22483",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-928-7e5d05071c2b-81c8868d1812.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T20:07:20.429Z",
+      "updatedAt": "2026-12-13T20:07:25.502Z",
       "commentId": 7678981359,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-868-e70dc56d9648-2f9846c913fa",
