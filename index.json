@@ -15,6 +15,23 @@
       "title": "Exact multiplicative complexity direct sum for Keccak chi^2: MC(chi^2_R) = 7R and exact 2,240 ANDs on 1,600-bit EthLib chi o chi",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "5335",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5415",
+        "problem": "keccak-proving",
+        "returned_points": "675",
+        "total_award_budgets": "148775",
+        "total_awarded": "147765",
+        "total_impact_points": "5347",
+        "total_initial_points": "142418",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23083",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-972-8d186565067b-7b97f2fa657a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-13T23:52:57.155Z",
+      "updatedAt": "2026-12-13T23:53:01.063Z",
       "commentId": 7682641752,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-974-a254434eb6a2-cc6c03bcb09e",
