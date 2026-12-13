@@ -15,6 +15,23 @@
       "title": "Packed-evaluation authenticity for the 26-variable Keccak-f[1600] slice: 2^17-point tiles evaluate all 24 rounds exactly",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "132425",
+        "total_awarded": "131415",
+        "total_impact_points": "5305",
+        "total_initial_points": "126110",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19855",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-794-22f3012778f8-50fc0af16392.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49077847615",
-      "updatedAt": "2026-12-13T06:46:08.715Z",
+      "updatedAt": "2026-12-13T06:46:13.215Z",
       "commentId": 7667084217,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-806-ed07314dba38-6cd1c782002d",
