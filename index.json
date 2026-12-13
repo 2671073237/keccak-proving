@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "pr-816-3a1afe78ce47-592c3d82d7cd",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 816,
+      "head": "3a1afe78ce4776658622d043ec9d281edbdf0ffb",
+      "wallet": "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "title": "Submission PR #816",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-816-3a1afe78ce47-592c3d82d7cd.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49082595358",
+      "updatedAt": "2026-12-13T07:38:13.412Z",
+      "commentId": 7667940593,
+      "needsResume": true
+    },
+    {
       "id": "pr-749-0fead0dffcfc-e72c571e32ca",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -22,27 +43,6 @@
       "updatedAt": "2026-12-13T07:37:36.976Z",
       "commentId": 7667910110,
       "creditDueAt": 1797147485150,
-      "needsResume": true
-    },
-    {
-      "id": "pr-816-3a1afe78ce47-592c3d82d7cd",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 816,
-      "head": "3a1afe78ce4776658622d043ec9d281edbdf0ffb",
-      "wallet": "0x2Bfd15650682e957701CdC2F6a5D55CBe6F5c686",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #816",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-816-3a1afe78ce47-592c3d82d7cd.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49081587550",
-      "updatedAt": "2026-12-13T07:31:08.241Z",
-      "commentId": 7667940593,
       "needsResume": true
     },
     {
