@@ -15,13 +15,30 @@
       "title": "Exact bit-cycle census of the Keccak rho step: order 64, cycle type 64x1 + 16x8 + 16x16 + 12x32 + 12x64",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "138550",
+        "total_awarded": "137540",
+        "total_impact_points": "5347",
+        "total_initial_points": "132193",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21038",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-849-a096945621e8-dae89e86c6e6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49121483032",
-      "updatedAt": "2026-12-13T14:53:21.204Z",
+      "updatedAt": "2026-12-13T14:53:26.275Z",
       "commentId": 7671970791,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-789-d864f00cb8bf-74bdcf9868c6",
