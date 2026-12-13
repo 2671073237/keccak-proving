@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The five silent (9,14) witnesses do not break width 51: 2k-12 tightness extends to the 23-place sets",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-810-d345974daee2-71b3bf5e1bef.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T04:14:20.233Z",
+      "updatedAt": "2026-12-13T04:14:24.082Z",
       "commentId": 7665602063,
       "needsResume": true
     },
