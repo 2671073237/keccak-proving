@@ -15,6 +15,23 @@
       "title": "Exact scalar-readout RMFE width is k at every channel count: dot product from two product coefficients, against arbitrary encoder and decoder",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2955",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2955",
+        "problem": "keccak-proving",
+        "returned_points": "495",
+        "total_award_budgets": "140025",
+        "total_awarded": "139015",
+        "total_impact_points": "5347",
+        "total_initial_points": "133668",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21333",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-831-3ce60d08436b-9cbeb72ff10e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T15:42:29.311Z",
+      "updatedAt": "2026-12-13T15:42:33.415Z",
       "commentId": 7674926744,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-842-2819b4c5ac4a-97b797ea30da",
