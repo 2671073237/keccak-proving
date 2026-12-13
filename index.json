@@ -15,6 +15,23 @@
       "title": "Quadratic functions on the Keccak chi graph span exactly degree four: dimension 31, 25 quadratic equations",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "148925",
+        "total_awarded": "147915",
+        "total_impact_points": "5347",
+        "total_initial_points": "142568",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23113",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-974-a254434eb6a2-cc6c03bcb09e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-13T23:57:48.043Z",
+      "updatedAt": "2026-12-13T23:57:51.888Z",
       "commentId": 7682783983,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-881-a6189730e832-9f017aae2f3f",
