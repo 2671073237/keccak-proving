@@ -15,13 +15,30 @@
       "title": "Exact partial-checkpoint restart frontier for Keccak-f[1600]: sub-1600-bit summaries never restart, split widths total 1600, k boundaries 1600k",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "450",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "140025",
+        "total_awarded": "139015",
+        "total_impact_points": "5347",
+        "total_initial_points": "133668",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21333",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-842-2819b4c5ac4a-97b797ea30da.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T15:48:20.414Z",
+      "updatedAt": "2026-12-13T15:48:25.198Z",
       "commentId": 7675019666,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-862-185800f9ad13-e87f17e9d73a",
