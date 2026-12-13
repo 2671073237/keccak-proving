@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The stable Keccak GKR verifier's shifted eq correlations by a carry automaton: 2,560 field multiplications per layer transition become 984",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-706-300e92224e47-27e4f11fe444.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49023542982",
-      "updatedAt": "2026-12-13T01:44:26.629Z",
+      "updatedAt": "2026-12-13T01:44:30.154Z",
       "commentId": 7663618616,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-706-300e92224e47-81f1a63900c7",
