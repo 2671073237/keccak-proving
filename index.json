@@ -15,6 +15,23 @@
       "title": "Exact Lemma-5 product sandwich for the Keccak-256 sponge capacity term: quantified deficit below the closed-form charge",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "450",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "139475",
+        "total_awarded": "138465",
+        "total_impact_points": "5347",
+        "total_initial_points": "133118",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21223",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-839-c3b6219fd1a7-23ba23c1c923.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T15:27:30.320Z",
+      "updatedAt": "2026-12-13T15:27:34.552Z",
       "commentId": 7674500288,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-859-bf05aa19c6b0-6050ec857a7f",
