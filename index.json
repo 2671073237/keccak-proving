@@ -15,15 +15,32 @@
       "title": "The five silent (9,14) witnesses do not break width 51: 2k-12 tightness extends to the 23-place sets",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "420",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "420",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "129575",
+        "total_awarded": "128565",
+        "total_impact_points": "5305",
+        "total_initial_points": "123260",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19285",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-233-3432146300f9-adb98f5c7881"
       ],
       "report": "reports/pr-810-d345974daee2-71b3bf5e1bef.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T04:18:57.118Z",
+      "updatedAt": "2026-12-13T04:19:02.295Z",
       "commentId": 7665602063,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-765-608d582336e8-7cb41b105869",
