@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pack 128 binary products in width 243 and attain width 2k-13 for 65 through 128 channels",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-140-2267d7a17d5c-dc4ace121080"
+      ],
       "report": "reports/pr-879-3cb60a4a15ea-17a97a0286fd.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T16:34:01.012Z",
+      "updatedAt": "2026-12-13T16:34:04.826Z",
       "commentId": 7675768659,
       "needsResume": true
     },
