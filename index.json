@@ -15,6 +15,23 @@
       "title": "EthLib Keccak-256 for 16 to 24 bytes: 36,736 AND gates for a raw Ethereum address",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "16584",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16708",
+        "problem": "keccak-proving",
+        "returned_points": "3244",
+        "total_award_budgets": "126975",
+        "total_awarded": "125965",
+        "total_impact_points": "5243",
+        "total_initial_points": "120722",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18827",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-764-ba1eabe0dddd-90a412f9f0c3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49023542982",
-      "updatedAt": "2026-12-13T00:58:19.192Z",
+      "updatedAt": "2026-12-13T00:58:24.203Z",
       "commentId": 7662913736,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-752-191b0fd3abc2-1a2b56288734",
