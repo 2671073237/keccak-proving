@@ -15,6 +15,23 @@
       "title": "Short EthLib Keccak-256 circuits: 34,915 ANDs for four bytes and five shared products at 9–15 bytes",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "17384",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17508",
+        "problem": "keccak-proving",
+        "returned_points": "3404",
+        "total_award_budgets": "129100",
+        "total_awarded": "128090",
+        "total_impact_points": "5243",
+        "total_initial_points": "122847",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19252",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-777-9fa2808e1597-a08512647be3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T03:48:55.299Z",
+      "updatedAt": "2026-12-13T03:48:58.676Z",
       "commentId": 7665223455,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-791-2eac2204e6a0-15080feb91ba",
