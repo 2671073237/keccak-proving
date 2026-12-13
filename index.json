@@ -15,13 +15,30 @@
       "title": "Exact multi-block private-length pad10*1 and general B-bit selector AND frontiers: 1,088N-8 and K-B gates iff, composed in 1,224N-9-B (closing #813/#820 gaps)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "137425",
+        "total_awarded": "136415",
+        "total_impact_points": "5347",
+        "total_initial_points": "131068",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20813",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-843-98d718fb5ebe-a6410ecec3f6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49117276210",
-      "updatedAt": "2026-12-13T13:51:44.636Z",
+      "updatedAt": "2026-12-13T13:51:49.711Z",
       "commentId": 7670179098,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-855-094d3f1fa01f-d29b019cfcd8",
