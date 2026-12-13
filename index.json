@@ -15,6 +15,23 @@
       "title": "Joint forward-inverse Keccak chi layer costs exactly ten AND gates per row: 3,200 for the full layer",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "75",
+        "points": "625",
+        "problem": "keccak-proving",
+        "returned_points": "110",
+        "total_award_budgets": "128625",
+        "total_awarded": "127615",
+        "total_impact_points": "5243",
+        "total_initial_points": "122372",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19157",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-771-85308834d210-7abacead69e9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T03:11:05.688Z",
+      "updatedAt": "2026-12-13T03:11:09.396Z",
       "commentId": 7664752178,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-804-944cd4f7c11a-0a253f296094",
