@@ -15,6 +15,23 @@
       "title": "Exact masked depth-two AND frontier of the second Keccak chi iterate: first layer 0/1/2/3 by mask type, one second-layer gate per output (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "keccak-proving",
+        "returned_points": "75",
+        "total_award_budgets": "144250",
+        "total_awarded": "143240",
+        "total_impact_points": "5347",
+        "total_initial_points": "137893",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22178",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-908-470d235074b1-859cfdd0feb0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T18:58:37.100Z",
+      "updatedAt": "2026-12-13T18:58:41.129Z",
       "commentId": 7677277532,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-913-6e17c5afe2a5-141e0e94566e",
