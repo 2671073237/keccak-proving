@@ -15,13 +15,30 @@
       "title": "Two-byte EthLib Keccak-256 with 137 ANDs through two layers and 33,993 for the digest",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "20934",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "21058",
+        "problem": "keccak-proving",
+        "returned_points": "4114",
+        "total_award_budgets": "138075",
+        "total_awarded": "137065",
+        "total_impact_points": "5347",
+        "total_initial_points": "131718",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20943",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-757-dbf74d68fa5d-90c82ab844b5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49121483032",
-      "updatedAt": "2026-12-13T14:34:43.228Z",
+      "updatedAt": "2026-12-13T14:34:48.578Z",
       "commentId": 7673835663,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-847-2a9fb3efff2d-865f8fe21238",
