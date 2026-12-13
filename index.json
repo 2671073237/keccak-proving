@@ -15,13 +15,30 @@
       "title": "Exact multiplication frontier for Keccak GKR eq tables and all marginals: 2^n-n-1 wires iff",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3580",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3580",
+        "problem": "keccak-proving",
+        "returned_points": "620",
+        "total_award_budgets": "146875",
+        "total_awarded": "145865",
+        "total_impact_points": "5347",
+        "total_initial_points": "140518",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22703",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-938-a7bc10ee3c33-f3952615cadb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T21:08:46.493Z",
+      "updatedAt": "2026-12-13T21:08:51.277Z",
       "commentId": 7679907411,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-929-4d8343ad8adb-62f51eac5e92",
