@@ -15,6 +15,23 @@
       "title": "A prime-field degree budget for nonlocal Keccak chi constraints",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "19809",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "19933",
+        "problem": "keccak-proving",
+        "returned_points": "3889",
+        "total_award_budgets": "135825",
+        "total_awarded": "134815",
+        "total_impact_points": "5305",
+        "total_initial_points": "129510",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20535",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-559-7a963a38c588-6888e522467d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49110625351",
-      "updatedAt": "2026-12-13T12:43:11.376Z",
+      "updatedAt": "2026-12-13T12:43:16.273Z",
       "commentId": 7671780437,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-825-4b202a515ba2-66ed3bc899c1",
