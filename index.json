@@ -15,13 +15,30 @@
       "title": "Exact Round-0 binary AND-gate frontier for EthLib Keccak-256 across all 1,089 bit-prefix lengths and single-block 24-round bounds",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "5010",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5090",
+        "problem": "keccak-proving",
+        "returned_points": "610",
+        "total_award_budgets": "146875",
+        "total_awarded": "145865",
+        "total_impact_points": "5347",
+        "total_initial_points": "140518",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22703",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-944-a65d4ffdcb94-e1de8416e862.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T21:21:19.367Z",
+      "updatedAt": "2026-12-13T21:21:24.737Z",
       "commentId": 7680000953,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-943-3bf175cf0a8d-4592ab008def",
