@@ -15,13 +15,30 @@
       "title": "Nonlinear RMFE encoders gain exactly zero width: arbitrary encoder with additive decoder normalizes, decoder additivity is the exact dividing line",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "135825",
+        "total_awarded": "134815",
+        "total_impact_points": "5305",
+        "total_initial_points": "129510",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20535",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-830-1b9ce6f12154-bceb42e61ab7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49111275891",
-      "updatedAt": "2026-12-13T12:58:20.958Z",
+      "updatedAt": "2026-12-13T12:58:26.180Z",
       "commentId": 7669241702,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-834-7bdce22f2fa6-507e754ca55f",
