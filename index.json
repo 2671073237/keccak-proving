@@ -15,6 +15,23 @@
       "title": "Exact adaptive error for 24 layers of cubic chi sumcheck with EthLib iota bits",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "17984",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18108",
+        "problem": "keccak-proving",
+        "returned_points": "3524",
+        "total_award_budgets": "132275",
+        "total_awarded": "131265",
+        "total_impact_points": "5305",
+        "total_initial_points": "125960",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19825",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-754-f3ca1f1104cd-fce6c5cf6d3f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49077847615",
-      "updatedAt": "2026-12-13T06:42:28.400Z",
+      "updatedAt": "2026-12-13T06:42:32.486Z",
       "commentId": 7667020757,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-794-22f3012778f8-50fc0af16392",
