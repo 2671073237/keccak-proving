@@ -15,6 +15,23 @@
       "title": "Four unrestricted Keccak-f[1600] steps need at least 1,614 AND gates for every choice of four indices",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "18284",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18408",
+        "problem": "keccak-proving",
+        "returned_points": "3584",
+        "total_award_budgets": "133675",
+        "total_awarded": "132665",
+        "total_impact_points": "5305",
+        "total_initial_points": "127360",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20105",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-749-0fead0dffcfc-e72c571e32ca.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49082669367",
-      "updatedAt": "2026-12-13T07:39:30.931Z",
+      "updatedAt": "2026-12-13T07:39:34.538Z",
       "commentId": 7667910110,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-816-3a1afe78ce47-592c3d82d7cd",
