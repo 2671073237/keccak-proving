@@ -15,6 +15,23 @@
       "title": "Two mixed differences on the first 192 bits isolate any of 1600 EthLib Keccak output coordinates",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "17534",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17658",
+        "problem": "keccak-proving",
+        "returned_points": "3434",
+        "total_award_budgets": "129725",
+        "total_awarded": "128715",
+        "total_impact_points": "5305",
+        "total_initial_points": "123410",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19315",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-763-e88734280190-fc091040feb4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T04:40:17.202Z",
+      "updatedAt": "2026-12-13T04:40:20.845Z",
       "commentId": 7665862733,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-812-084dbf5e3726-bbfc1005b620",
