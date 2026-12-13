@@ -15,13 +15,30 @@
       "title": "Two Keccak lanes in one binary polynomial product: 128 channels at width 243",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "16584",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16708",
+        "problem": "keccak-proving",
+        "returned_points": "3244",
+        "total_award_budgets": "127450",
+        "total_awarded": "126440",
+        "total_impact_points": "5243",
+        "total_initial_points": "121197",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18922",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-787-cd46d660f58b-4f152c290121.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49023542982",
-      "updatedAt": "2026-12-13T01:20:43.596Z",
+      "updatedAt": "2026-12-13T01:20:48.718Z",
       "commentId": 7663253415,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-772-fda252469d80-ed405a296f1d",
