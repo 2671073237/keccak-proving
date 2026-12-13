@@ -15,6 +15,23 @@
       "title": "Exact depth-two AND frontier of the second Keccak chi iterate: three first-layer and five second-layer gates, eight total (formal)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "keccak-proving",
+        "returned_points": "45",
+        "total_award_budgets": "140725",
+        "total_awarded": "139715",
+        "total_impact_points": "5347",
+        "total_initial_points": "134368",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21473",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-866-99a7700bc8af-f2583f13d039.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T16:05:31.124Z",
+      "updatedAt": "2026-12-13T16:05:34.956Z",
       "commentId": 7675238293,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-863-3806090b67a5-749080d19eca",
