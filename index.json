@@ -15,13 +15,30 @@
       "title": "Exact polar rank frontier of the Keccak chi row: kernel sizes 32/8/4/2 by direction weight and cyclic adjacency (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "142100",
+        "total_awarded": "141090",
+        "total_impact_points": "5347",
+        "total_initial_points": "135743",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "21748",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-895-c01528af7d25-2a6daaeb9307.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49125526546",
-      "updatedAt": "2026-12-13T17:36:04.596Z",
+      "updatedAt": "2026-12-13T17:36:09.866Z",
       "commentId": 7676702271,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-880-ef0d573d6137-b9a9a65e8387",
