@@ -15,6 +15,23 @@
       "title": "Eight unrestricted Keccak-f[1600] rounds require at least 2,400 binary AND gates",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "5010",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5090",
+        "problem": "keccak-proving",
+        "returned_points": "610",
+        "total_award_budgets": "144100",
+        "total_awarded": "143090",
+        "total_impact_points": "5347",
+        "total_initial_points": "137743",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22148",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-907-0c484209a108-b99d26c198d5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T18:53:32.617Z",
+      "updatedAt": "2026-12-13T18:53:36.345Z",
       "commentId": 7677255103,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-872-a18debf08bc1-a8301d64f8c6",
