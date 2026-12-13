@@ -15,6 +15,23 @@
       "title": "Keccak chi layer over any field costs exactly five multiplications per row: 1,600 for the full layer, any characteristic",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "75",
+        "points": "1825",
+        "problem": "keccak-proving",
+        "returned_points": "350",
+        "total_award_budgets": "132125",
+        "total_awarded": "131115",
+        "total_impact_points": "5305",
+        "total_initial_points": "125810",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19795",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-814-9695df70777b-a1122b0ccd19.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49075810560",
-      "updatedAt": "2026-12-13T06:22:36.013Z",
+      "updatedAt": "2026-12-13T06:22:40.251Z",
       "commentId": 7666975555,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-754-f3ca1f1104cd-fce6c5cf6d3f",
