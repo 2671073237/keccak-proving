@@ -15,6 +15,23 @@
       "title": "Prove a 1,616-AND lower bound for 24-round EthLib Keccak-f[1600] using a sparse rank certificate",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1125",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1125",
+        "problem": "keccak-proving",
+        "returned_points": "225",
+        "total_award_budgets": "146400",
+        "total_awarded": "145390",
+        "total_impact_points": "5347",
+        "total_initial_points": "140043",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22608",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-934-8d022558adfe-3a3c438e09de.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T20:54:41.749Z",
+      "updatedAt": "2026-12-13T20:54:45.675Z",
       "commentId": 7679513148,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-935-379dc510516e-4a8338496378",
