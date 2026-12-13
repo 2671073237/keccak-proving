@@ -15,6 +15,23 @@
       "title": "Exact degree-ten prime-field constraint count for the Boolean Keccak chi boundary",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "19484",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "19608",
+        "problem": "keccak-proving",
+        "returned_points": "3824",
+        "total_award_budgets": "135500",
+        "total_awarded": "134490",
+        "total_impact_points": "5305",
+        "total_initial_points": "129185",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20470",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-560-e3ec9cdd8941-52367aa229a2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49106500479",
-      "updatedAt": "2026-12-13T12:00:20.989Z",
+      "updatedAt": "2026-12-13T12:00:25.333Z",
       "commentId": 7671506690,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-822-a1e18e81cf61-4f702ae7e35a",
