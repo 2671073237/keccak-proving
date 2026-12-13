@@ -15,6 +15,23 @@
       "title": "Keccak byte-bank saturation classified: exact threshold 199+rank+nc for every round subset, five rounds minimal (closing the stated gap in #888)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1175",
+        "problem": "keccak-proving",
+        "returned_points": "235",
+        "total_award_budgets": "147350",
+        "total_awarded": "146340",
+        "total_impact_points": "5347",
+        "total_initial_points": "140993",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22798",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-922-52632be2c4fd-ef9ee0e831e0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T22:04:49.038Z",
+      "updatedAt": "2026-12-13T22:04:52.904Z",
       "commentId": 7680305493,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-878-7639d956cc24-8170d25e8f10",
