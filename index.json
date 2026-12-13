@@ -15,13 +15,30 @@
       "title": "Eight unrestricted Keccak-f[1600] steps require at least 1,854 binary AND gates",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "16359",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16483",
+        "problem": "keccak-proving",
+        "returned_points": "3199",
+        "total_award_budgets": "126425",
+        "total_awarded": "125415",
+        "total_impact_points": "5243",
+        "total_initial_points": "120172",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "18717",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-774-8f8c91c1d3c8-cc021f6219a1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49023542982",
-      "updatedAt": "2026-12-13T00:14:58.485Z",
+      "updatedAt": "2026-12-13T00:15:03.417Z",
       "commentId": 7662096998,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-726-b47c13346caa-4b6070bfeaa5",
