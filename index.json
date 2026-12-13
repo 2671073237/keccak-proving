@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "pr-764-ba1eabe0dddd-90a412f9f0c3",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 764,
+      "head": "ba1eabe0ddddcf662279636d7acddb0487870e45",
+      "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "title": "Submission PR #764",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-764-ba1eabe0dddd-90a412f9f0c3.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49023542982",
+      "updatedAt": "2026-12-13T00:50:21.914Z",
+      "commentId": 7662913736,
+      "needsResume": true
+    },
+    {
       "id": "pr-752-191b0fd3abc2-1a2b56288734",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
