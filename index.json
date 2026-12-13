@@ -15,13 +15,30 @@
       "title": "Every bit permutation that conjugates the fused Keccak rho-pi-chi-iota map is a common lane rotation: exact classification for any round constants",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3564",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3564",
+        "problem": "keccak-proving",
+        "returned_points": "644",
+        "total_award_budgets": "130775",
+        "total_awarded": "129765",
+        "total_impact_points": "5305",
+        "total_initial_points": "124460",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19525",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-811-35843a2c981b-ed2f5d96cfd7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49072577053",
-      "updatedAt": "2026-12-13T05:39:16.061Z",
+      "updatedAt": "2026-12-13T05:39:22.514Z",
       "commentId": 7665990773,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-761-17a5216e7f38-79d289d1e632",
