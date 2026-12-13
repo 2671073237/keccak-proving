@@ -15,6 +15,23 @@
       "title": "Affine RMFE packings gain exactly zero width: constant offsets normalize to additive packings at every k and d",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "128400",
+        "total_awarded": "127390",
+        "total_impact_points": "5243",
+        "total_initial_points": "122147",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19112",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-802-b6785593d70e-1b737870ff8d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T02:46:59.263Z",
+      "updatedAt": "2026-12-13T02:47:03.091Z",
       "commentId": 7664434369,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-788-381859158d8f-d354ca7004fd",
