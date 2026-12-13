@@ -15,6 +15,23 @@
       "title": "Two field products per Keccak chi row: exact width three with a linear bypass, exact width four without",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1400",
+        "problem": "keccak-proving",
+        "returned_points": "220",
+        "total_award_budgets": "148450",
+        "total_awarded": "147440",
+        "total_impact_points": "5347",
+        "total_initial_points": "142093",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23018",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-960-5a1e73e6d65d-86888b4e67b8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T23:14:23.766Z",
+      "updatedAt": "2026-12-13T23:14:27.351Z",
       "commentId": 7681847191,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-961-76c358c97747-bd6a667e4fbb",
