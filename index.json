@@ -15,15 +15,32 @@
       "title": "No (5,9) place can break width 51: the (27,42) frontier forces both centers, for every modulus",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "420",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "420",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "133525",
+        "total_awarded": "132515",
+        "total_impact_points": "5305",
+        "total_initial_points": "127210",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20075",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-233-3432146300f9-adb98f5c7881"
       ],
       "report": "reports/pr-818-9ad17aa0f114-b2084f79da92.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49080993934",
-      "updatedAt": "2026-12-13T07:19:37.211Z",
+      "updatedAt": "2026-12-13T07:19:43.236Z",
       "commentId": 7667306245,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-749-0fead0dffcfc-e72c571e32ca",
