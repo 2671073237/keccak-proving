@@ -15,13 +15,30 @@
       "title": "EthLib Keccak unpad exact: succeeds iff empty at rate 0, iff pad at positive rate",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "128625",
+        "total_awarded": "127615",
+        "total_impact_points": "5243",
+        "total_initial_points": "122372",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19157",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-628-b102c77c35c1-d7c8d2e93326.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T03:18:26.704Z",
+      "updatedAt": "2026-12-13T03:18:31.970Z",
       "commentId": 7664856541,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-795-722dbeed0c69-6a17d4f554ed",
