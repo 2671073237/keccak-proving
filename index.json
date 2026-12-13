@@ -15,6 +15,23 @@
       "title": "Deriving the unary length selector from a binary length: exactly 127 AND gates (closing the stated gap in #813)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "700",
+        "problem": "keccak-proving",
+        "returned_points": "140",
+        "total_award_budgets": "133825",
+        "total_awarded": "132815",
+        "total_impact_points": "5305",
+        "total_initial_points": "127510",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20135",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-820-4ac46164367c-1924876c7e83.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49091522426",
-      "updatedAt": "2026-12-13T09:17:58.883Z",
+      "updatedAt": "2026-12-13T09:18:02.615Z",
       "commentId": 7667766379,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-744-223ad8a5b62b-1a4e0dd041fa",
