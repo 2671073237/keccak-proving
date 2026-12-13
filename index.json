@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-834-7bdce22f2fa6-507e754ca55f",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 834,
+      "head": "7bdce22f2fa645a17bc8c1135e08aee886eca6f1",
+      "wallet": "0xd9BD93BE5aDA8b5366d944Cd7DAA8d97f7FE753a",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "The 5k ≤ 3d+6 data route is closed: no limit or dualWords table can certify pr-49's six new endpoints",
+      "status": "credited",
+      "points": "283",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "680",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "680",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "136150",
+        "total_awarded": "135075",
+        "total_impact_points": "5305",
+        "total_initial_points": "129770",
+        "total_note_points": "10575",
+        "total_reserved_points": "1075",
+        "total_returned_points": "20535",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "23",
+      "reserveSettled": true,
+      "impact": {
+        "downstream": "pr-834-7bdce22f2fa6-507e754ca55f",
+        "status": "settled",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "42",
+        "returned_points": "23",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-49-d9596e6f68b4-94676f5ceb8d",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse extends beyond carrying the earlier bound into the result's first component. The downstream proof analyzes the earlier certification framework itself: group-count arguments defeat its ordinary and alternate length gates, explicit XOR witnesses defeat separation for every dualWords table, and endpoint and limit checks close specific repair routes. Replacing this framework would change the mathematical question, not merely substitute routine infrastructure. This supports band2, but the demonstrated impact remains confined to this certification route and does not justify band3.",
+            "reason_hash": "5a6f609063a43275563f9b6a79de83b29c3aac1d5329cc97f7d23d81ccfc7818"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor. The standing-bound restatement alone would not justify this award, but the framework-specific obstruction proofs demonstrate meaningful reuse. Treat the framework and bound as one dependency, without duplicate or artificially split awards. The upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
+      "dependencies": [
+        "pr-49-d9596e6f68b4-94676f5ceb8d"
+      ],
+      "report": "reports/pr-834-7bdce22f2fa6-507e754ca55f.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49114784347",
+      "updatedAt": "2026-12-13T13:24:37.512Z",
+      "commentId": 7669332444,
+      "needsResume": true
+    },
+    {
       "id": "pr-835-29ba3ba55a77-9ccb2ef09a01",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -76,70 +140,6 @@
       "updatedAt": "2026-12-13T13:23:41.659Z",
       "commentId": 7672669432,
       "creditDueAt": 1797168249283,
-      "needsResume": true
-    },
-    {
-      "id": "pr-834-7bdce22f2fa6-507e754ca55f",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 834,
-      "head": "7bdce22f2fa645a17bc8c1135e08aee886eca6f1",
-      "wallet": "0xd9BD93BE5aDA8b5366d944Cd7DAA8d97f7FE753a",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "The 5k ≤ 3d+6 data route is closed: no limit or dualWords table can certify pr-49's six new endpoints",
-      "status": "credited",
-      "points": "283",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "680",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "680",
-        "problem": "keccak-proving",
-        "returned_points": "0",
-        "total_award_budgets": "136150",
-        "total_awarded": "135075",
-        "total_impact_points": "5305",
-        "total_initial_points": "129770",
-        "total_note_points": "10575",
-        "total_reserved_points": "1075",
-        "total_returned_points": "20535",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "23",
-      "reserveSettled": true,
-      "impact": {
-        "downstream": "pr-834-7bdce22f2fa6-507e754ca55f",
-        "status": "settled",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "42",
-        "returned_points": "23",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-49-d9596e6f68b4-94676f5ceb8d",
-            "points": "42",
-            "reason_excerpt": "Substantive reuse extends beyond carrying the earlier bound into the result's first component. The downstream proof analyzes the earlier certification framework itself: group-count arguments defeat its ordinary and alternate length gates, explicit XOR witnesses defeat separation for every dualWords table, and endpoint and limit checks close specific repair routes. Replacing this framework would change the mathematical question, not merely substitute routine infrastructure. This supports band2, but the demonstrated impact remains confined to this certification route and does not justify band3.",
-            "reason_hash": "5a6f609063a43275563f9b6a79de83b29c3aac1d5329cc97f7d23d81ccfc7818"
-          }
-        ],
-        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor. The standing-bound restatement alone would not justify this award, but the framework-specific obstruction proofs demonstrate meaningful reuse. Treat the framework and bound as one dependency, without duplicate or artificially split awards. The upfront payout remains unchanged, with no additional issuance or recursive propagation."
-      },
-      "dependencies": [
-        "pr-49-d9596e6f68b4-94676f5ceb8d"
-      ],
-      "report": "reports/pr-834-7bdce22f2fa6-507e754ca55f.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49113002578",
-      "updatedAt": "2026-12-13T13:18:49.894Z",
-      "commentId": 7669332444,
       "needsResume": true
     },
     {
