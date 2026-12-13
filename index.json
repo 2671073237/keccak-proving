@@ -15,6 +15,23 @@
       "title": "Joint unconditional and control-gated Keccak chi layers cost exactly ten AND gates per row: 3,200 for the full layer",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "148450",
+        "total_awarded": "147440",
+        "total_impact_points": "5347",
+        "total_initial_points": "142093",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23018",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-961-76c358c97747-bd6a667e4fbb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T23:15:01.046Z",
+      "updatedAt": "2026-12-13T23:15:04.826Z",
       "commentId": 7681849028,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-960-5a1e73e6d65d-86888b4e67b8",
