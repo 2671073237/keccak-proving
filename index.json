@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-803-91d236fc6de7-d0ffcc13d7e8",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-735-d636b0145905-3ef832c5a461",
+            "points": "62",
+            "reason_excerpt": "The verified proof body of NineFold.result uses #735 beyond a citation. It calls KeccakTraceZerocheck.result (.2.1) to show that a good trace ends at keccakF of its input. It also relies on #735's defectB/honestB/exists_defect/honest_defect semantics and its badTrace single-defect witness and badTrace_bit/badTrace_dishonest lemmas. From the multilinear toolkit it uses mlin, mlin_cons, mlin_zero, mlin_count (the MLE distance count), mlin_indicator, LowDeg and lowdeg_prod, plus card_ne_ge. These are load-bearing in the faithful, sharpTable, completeness, soundness-floor and attainment steps. The",
+            "reason_hash": "5426660f1124b6450e5ab1cff807d2d72a99600d240615565f527a981728765f"
+          }
+        ],
+        "reason": "One eligible dependency, #735, has verified proof-body use that is substantive and hard to replace. It supplies the semantic anchor to keccakF, the defect and badTrace machinery, and the MLE counting lemmas. The new protocol analysis and lower bound are #803's own work. One band-2 award is made (62 of the 95-point reserve). Allocation is by mathematical use alone, independent of wallet or account arrangement, and the rest of the reserve is not spent and returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-735-d636b0145905-3ef832c5a461"
       ],
       "report": "reports/pr-803-91d236fc6de7-d0ffcc13d7e8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T03:57:47.763Z",
+      "updatedAt": "2026-12-13T03:57:51.307Z",
       "commentId": 7665285079,
       "needsResume": true
     },
