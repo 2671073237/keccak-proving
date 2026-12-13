@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The 5k ≤ 3d+6 data route is closed: no limit or dualWords table can certify pr-49's six new endpoints",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "260",
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-49-d9596e6f68b4-94676f5ceb8d"
       ],
       "report": "reports/pr-834-7bdce22f2fa6-507e754ca55f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49112762496",
-      "updatedAt": "2026-12-13T13:04:45.180Z",
+      "updatedAt": "2026-12-13T13:04:49.520Z",
       "commentId": 7669332444,
       "needsResume": true
     },
