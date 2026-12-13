@@ -15,6 +15,23 @@
       "title": "Three Keccak-f[1600] rounds: degree 16 for every separated pair of output bits",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "20609",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20733",
+        "problem": "keccak-proving",
+        "returned_points": "4049",
+        "total_award_budgets": "137425",
+        "total_awarded": "136415",
+        "total_impact_points": "5347",
+        "total_initial_points": "131068",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "20813",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-746-6dbc40636f3e-92b30b4c6cc2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49115114727",
-      "updatedAt": "2026-12-13T13:41:12.052Z",
+      "updatedAt": "2026-12-13T13:41:16.365Z",
       "commentId": 7673093552,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-837-2d3fdae32b2e-f0d830eefc77",
