@@ -15,13 +15,30 @@
       "title": "Exact diagonal rotation symmetry of Keccak-f[1600] rounds and the lane-constant fixed-state census",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "144250",
+        "total_awarded": "143240",
+        "total_impact_points": "5347",
+        "total_initial_points": "137893",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22178",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-872-a18debf08bc1-a8301d64f8c6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T19:00:09.816Z",
+      "updatedAt": "2026-12-13T19:00:15.508Z",
       "commentId": 7677690490,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-908-470d235074b1-859cfdd0feb0",
