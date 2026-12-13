@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-818-9ad17aa0f114-b2084f79da92",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 818,
+      "head": "9ad17aa0f11401063737530ff07c9d16ff9e936d",
+      "wallet": "0xd9BD93BE5aDA8b5366d944Cd7DAA8d97f7FE753a",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "No (5,9) place can break width 51: the (27,42) frontier forces both centers, for every modulus",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-233-3432146300f9-adb98f5c7881"
+      ],
+      "report": "reports/pr-818-9ad17aa0f114-b2084f79da92.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49080993934",
+      "updatedAt": "2026-12-13T07:18:25.429Z",
+      "commentId": 7667306245,
+      "needsResume": true
+    },
+    {
       "id": "pr-749-0fead0dffcfc-e72c571e32ca",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -45,31 +70,6 @@
       "updatedAt": "2026-12-13T07:15:26.826Z",
       "commentId": 7666822969,
       "creditDueAt": 1797146154884,
-      "needsResume": true
-    },
-    {
-      "id": "pr-818-9ad17aa0f114-b2084f79da92",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 818,
-      "head": "9ad17aa0f11401063737530ff07c9d16ff9e936d",
-      "wallet": "0xd9BD93BE5aDA8b5366d944Cd7DAA8d97f7FE753a",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "No (5,9) place can break width 51: the (27,42) frontier forces both centers, for every modulus",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-233-3432146300f9-adb98f5c7881"
-      ],
-      "report": "reports/pr-818-9ad17aa0f114-b2084f79da92.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49079963074",
-      "updatedAt": "2026-12-13T07:14:30.969Z",
-      "commentId": 7667306245,
       "needsResume": true
     },
     {
