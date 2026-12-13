@@ -15,6 +15,23 @@
       "title": "Every attainable collision set for power batching M Keccak-256 digest claims in a padded table",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "18134",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18258",
+        "problem": "keccak-proving",
+        "returned_points": "3554",
+        "total_award_budgets": "133050",
+        "total_awarded": "132040",
+        "total_impact_points": "5305",
+        "total_initial_points": "126735",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19980",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-750-73f022d7ebc1-40aad855715a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49079667542",
-      "updatedAt": "2026-12-13T07:05:42.762Z",
+      "updatedAt": "2026-12-13T07:05:46.703Z",
       "commentId": 7667481841,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-813-62399d0a9288-85787267a0c3",
