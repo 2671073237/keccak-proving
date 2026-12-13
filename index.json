@@ -13,15 +13,16 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Every degree-11 type attains silent arity 5: witnesses for x^11 and the irreducible type, closing the arity-5 row",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "at most one credited research note per GitHub account; submit a formal kernel-checked proof",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-804-944cd4f7c11a-0a253f296094.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T03:09:11.570Z",
+      "updatedAt": "2026-12-13T03:09:14.611Z",
       "commentId": 7664721028,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-795-722dbeed0c69-6a17d4f554ed",
