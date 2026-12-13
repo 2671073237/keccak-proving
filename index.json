@@ -15,13 +15,30 @@
       "title": "Exactly two families of Keccak column pairs share multiple chi rows under rho-pi",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "16909",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17033",
+        "problem": "keccak-proving",
+        "returned_points": "3309",
+        "total_award_budgets": "128400",
+        "total_awarded": "127390",
+        "total_impact_points": "5243",
+        "total_initial_points": "122147",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19112",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-788-381859158d8f-d354ca7004fd.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T02:53:03.144Z",
+      "updatedAt": "2026-12-13T02:53:07.763Z",
       "commentId": 7664442456,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-796-acad9a775297-a91d14b7e446",
