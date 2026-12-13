@@ -15,6 +15,23 @@
       "title": "Exact prime-field Keccak chi depth-2 complexity: x^2=x strictly separates 7 vs 8 per row (2,240 on EthLib) and 32-mask frontier",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1675",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1675",
+        "problem": "keccak-proving",
+        "returned_points": "335",
+        "total_award_budgets": "146875",
+        "total_awarded": "145865",
+        "total_impact_points": "5347",
+        "total_initial_points": "140518",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22703",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-942-2a46fea03bd4-bc8919445d21.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49159982611",
-      "updatedAt": "2026-12-13T20:58:51.576Z",
+      "updatedAt": "2026-12-13T20:58:55.901Z",
       "commentId": 7679831494,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-920-6c7cffea9bd8-3b1d372b5d55",
