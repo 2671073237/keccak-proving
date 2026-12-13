@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Prove the 64-channel RMFE packing width is at least 105",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-34-d5012d393e53-f3a8c1925953",
+        "pr-203-10658d977467-62f2b67dec2e"
+      ],
       "report": "reports/pr-402-e6610ceec9cb-2feeb023980b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49107352907",
-      "updatedAt": "2026-12-13T12:12:55.217Z",
+      "updatedAt": "2026-12-13T12:12:59.047Z",
       "commentId": 7671710106,
       "needsResume": true
     },
