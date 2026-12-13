@@ -15,6 +15,23 @@
       "title": "Full 320-row second chi iterate at depth two: exactly 1,600 second-layer AND gates, cross-row sharing cannot help",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2025",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2025",
+        "problem": "keccak-proving",
+        "returned_points": "345",
+        "total_award_budgets": "143450",
+        "total_awarded": "142440",
+        "total_impact_points": "5347",
+        "total_initial_points": "137093",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22018",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-899-d41b66a38802-0b45a68fb60a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142591428",
-      "updatedAt": "2026-12-13T18:12:28.413Z",
+      "updatedAt": "2026-12-13T18:12:32.806Z",
       "commentId": 7676948747,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-902-8815590dd3d9-d08d940da3e2",
