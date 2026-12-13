@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-559-7a963a38c588-6888e522467d",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 559,
+      "head": "7a963a38c588e29738efb7671c64d8c7fad3625c",
+      "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "A prime-field degree budget for nonlocal Keccak chi constraints",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-559-7a963a38c588-6888e522467d.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49108816479",
+      "updatedAt": "2026-12-13T12:25:11.944Z",
+      "commentId": 7671780437,
+      "needsResume": true
+    },
+    {
       "id": "pr-402-e6610ceec9cb-2feeb023980b",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -82,27 +105,6 @@
       "updatedAt": "2026-12-13T12:23:19.648Z",
       "commentId": 7671863590,
       "needsResume": false
-    },
-    {
-      "id": "pr-559-7a963a38c588-6888e522467d",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 559,
-      "head": "7a963a38c588e29738efb7671c64d8c7fad3625c",
-      "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #559",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-559-7a963a38c588-6888e522467d.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49107352907",
-      "updatedAt": "2026-12-13T12:14:40.927Z",
-      "commentId": 7671780437,
-      "needsResume": true
     },
     {
       "id": "pr-560-e3ec9cdd8941-52367aa229a2",
