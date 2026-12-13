@@ -15,13 +15,30 @@
       "title": "Exact period frontier of Keccak lane rotation: k iterations of rotl by n are the identity on every lane iff 64 divides k*n",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "keccak-proving",
+        "returned_points": "65",
+        "total_award_budgets": "145925",
+        "total_awarded": "144915",
+        "total_impact_points": "5347",
+        "total_initial_points": "139568",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "22513",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-930-c5ec60e42ee3-9d2c44b1eec8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49142594784",
-      "updatedAt": "2026-12-13T20:25:35.034Z",
+      "updatedAt": "2026-12-13T20:25:39.876Z",
       "commentId": 7679383766,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-915-d493c8678523-cb87f5065d8a",
