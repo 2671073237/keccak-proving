@@ -15,13 +15,30 @@
       "title": "Universal 2|V| first-round AND upper bound and exact 128k full-lane law for single-column Keccak-f[1600] witnesses under every rho offset table",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "129575",
+        "total_awarded": "128565",
+        "total_impact_points": "5305",
+        "total_initial_points": "123260",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "19285",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-416-67bafa9e80b5-91e948e7cd2c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T04:09:08.728Z",
+      "updatedAt": "2026-12-13T04:09:13.601Z",
       "commentId": 7665482771,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-767-96cef406771b-af38fea539d3",
