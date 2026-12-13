@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Nine quadratic rounds for all 38,400 EthLib Keccak trace equations: sharp adaptive error and optimal address dimension under fixed additive compression",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-735-d636b0145905-3ef832c5a461"
+      ],
       "report": "reports/pr-803-91d236fc6de7-d0ffcc13d7e8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49040462330",
-      "updatedAt": "2026-12-13T03:49:45.516Z",
+      "updatedAt": "2026-12-13T03:49:48.906Z",
       "commentId": 7665285079,
       "needsResume": true
     },
