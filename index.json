@@ -15,13 +15,30 @@
       "title": "Joint chi and second-iterate chi2 readout costs exactly ten AND gates per row: 3,200 for the full layer",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "152225",
+        "total_awarded": "151215",
+        "total_impact_points": "5347",
+        "total_initial_points": "145868",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23773",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1014-9b3847b6080c-2edbd1d9538d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49202020016",
-      "updatedAt": "2026-12-14T04:11:36.541Z",
+      "updatedAt": "2026-12-14T04:11:41.767Z",
       "commentId": 7685620861,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1013-efbb67d80f6e-ae5d165216ea",
