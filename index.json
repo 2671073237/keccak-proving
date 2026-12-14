@@ -15,6 +15,23 @@
       "title": "Nonlinear-decoder and fully nonlinear binary RMFE packing frontier over GF(2)[X], binary fields, and arbitrary integral domains",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2525",
+        "problem": "keccak-proving",
+        "returned_points": "505",
+        "total_award_budgets": "172775",
+        "total_awarded": "171765",
+        "total_impact_points": "5499",
+        "total_initial_points": "166266",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27731",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1233-5458fa99c5fb-9fe66c6d5825.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49274976061",
-      "updatedAt": "2026-12-14T18:39:43.924Z",
+      "updatedAt": "2026-12-14T18:39:48.890Z",
       "commentId": 7701086013,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1235-966540f13da3-0f6992303d6e",
