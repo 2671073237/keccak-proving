@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Sharp universal accumulation cutoff for binary polynomial RMFE is floor(k/4) + 1",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-852-1535d4323adf-19cc4eb4565f"
+      ],
       "report": "reports/pr-1097-16d677d49f19-ef408eedc1a4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223880668",
-      "updatedAt": "2026-12-14T08:45:53.274Z",
+      "updatedAt": "2026-12-14T08:45:57.675Z",
       "commentId": 7691456706,
       "needsResume": true
     },
