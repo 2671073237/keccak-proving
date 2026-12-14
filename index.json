@@ -15,6 +15,23 @@
       "title": "Keccak chi layer under a row-weight promise: exactly five ANDs per row at weights two and three, none otherwise",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "155150",
+        "total_awarded": "154140",
+        "total_impact_points": "5347",
+        "total_initial_points": "148793",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24358",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1068-1942928ff8ea-a72636f9aafb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223777625",
-      "updatedAt": "2026-12-14T06:59:25.119Z",
+      "updatedAt": "2026-12-14T06:59:29.377Z",
       "commentId": 7689260504,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1058-28fc25fec850-a12157edf1b9",
