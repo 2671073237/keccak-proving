@@ -15,13 +15,30 @@
       "title": "Exact Walsh spectrum of the full inverse Keccak chi layer: parity rows cost an extra factor 1/2",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "149725",
+        "total_awarded": "148715",
+        "total_impact_points": "5347",
+        "total_initial_points": "143368",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23273",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-984-65c6a8c9bbd7-1187a6bf4034.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-14T00:53:33.453Z",
+      "updatedAt": "2026-12-14T00:53:38.773Z",
       "commentId": 7683762849,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-927-546b212649b2-94899f03a328",
