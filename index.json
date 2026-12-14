@@ -15,6 +15,23 @@
       "title": "Four quadratic GF(2) equations check a Keccak chi row and three cannot: 1,280 check the full layer",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5530",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5530",
+        "problem": "keccak-proving",
+        "returned_points": "1010",
+        "total_award_budgets": "157675",
+        "total_awarded": "156665",
+        "total_impact_points": "5347",
+        "total_initial_points": "151318",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24863",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1091-7628d84efcf3-6e5b6b542501.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223880668",
-      "updatedAt": "2026-12-14T08:47:26.623Z",
+      "updatedAt": "2026-12-14T08:47:30.660Z",
       "commentId": 7691221125,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1097-16d677d49f19-ef408eedc1a4",
