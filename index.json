@@ -15,6 +15,23 @@
       "title": "Chi-row affine-hyperplane rank classification, rho-pi cycle type 1^64 192^8, exact two-round dependency support census",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "keccak-proving",
+        "returned_points": "65",
+        "total_award_budgets": "162075",
+        "total_awarded": "161065",
+        "total_impact_points": "5469",
+        "total_initial_points": "155596",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25621",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-901-6bd5650453b9-4c23a144048b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49254035614",
-      "updatedAt": "2026-12-14T10:23:21.469Z",
+      "updatedAt": "2026-12-14T10:23:25.920Z",
       "commentId": 7694470492,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1104-2fc7810ae311-cd75d516c589",
