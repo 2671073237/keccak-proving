@@ -15,13 +15,30 @@
       "title": "Keccak chi row differential uniformity is exactly 8, attained only at weight-one input differences",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "172775",
+        "total_awarded": "171765",
+        "total_impact_points": "5499",
+        "total_initial_points": "166266",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27731",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1236-402a99af6948-07adbbf35bc3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49274976061",
-      "updatedAt": "2026-12-14T18:56:26.158Z",
+      "updatedAt": "2026-12-14T18:56:33.082Z",
       "commentId": 7701390632,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1206-d47826ab73bd-f3b05f1a2a2a",
