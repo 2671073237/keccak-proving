@@ -15,6 +15,23 @@
       "title": "Bit-oriented private-length pad10*1 costs exactly r-2 AND gates at rate r: 1,086 for Keccak-256",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4205",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4205",
+        "problem": "keccak-proving",
+        "returned_points": "745",
+        "total_award_budgets": "149875",
+        "total_awarded": "148865",
+        "total_impact_points": "5347",
+        "total_initial_points": "143518",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23303",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-968-4c37c8bb7eeb-ff4bf87ad8c2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-14T01:27:57.016Z",
+      "updatedAt": "2026-12-14T01:28:01.253Z",
       "commentId": 7684160682,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-973-6920d9ed148b-6b76bf0f64a9",
