@@ -15,6 +15,23 @@
       "title": "Twenty disjoint triples compress six-step Keccak differences from order 64 to 16",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "23284",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23408",
+        "problem": "keccak-proving",
+        "returned_points": "4584",
+        "total_award_budgets": "156575",
+        "total_awarded": "155565",
+        "total_impact_points": "5347",
+        "total_initial_points": "150218",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24643",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1073-c9e2b15e5de6-77bc1959f5b6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223777625",
-      "updatedAt": "2026-12-14T07:48:01.771Z",
+      "updatedAt": "2026-12-14T07:48:06.249Z",
       "commentId": 7690830593,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1000-0d9e9f74d022-be383d7c44df",
