@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Eight don't-care row patterns do save an AND gate: the seven-pattern threshold of credited pr-1082 is sharp, exactly 4n for each product coset",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-1082-4e3b1cb4f327-373c21d71b43"
+      ],
       "report": "reports/pr-1126-ddd5b8a4dccb-30632bb0f237.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T11:19:09.291Z",
+      "updatedAt": "2026-12-14T11:19:13.655Z",
       "commentId": 7692964638,
       "needsResume": true
     },
