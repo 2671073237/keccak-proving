@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exactly 91 products for all 40 Keccak GKR correlations in a paired streaming model",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-709-7dc99fd28a53-e7b0055f09bb"
+      ],
       "report": "reports/pr-1184-4d56c62ec12f-8d4867a5f731.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:40:58.451Z",
+      "updatedAt": "2026-12-14T14:41:03.051Z",
       "commentId": 7696604129,
       "needsResume": true
     },
