@@ -20,13 +20,30 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1034-22cefa1aa03d-c06093e23d7e",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-88-06ecc1b9e3ad-4dbda1379290",
+            "points": "60",
+            "reason_excerpt": "The downstream proof body directly uses the credited pr-88 result in the escape lemma: it instantiates Contribution.result at degree 2 to bound the per-round Schwartz-Zippel escape by 2/|F|, and this bound is applied across the six middle-state rounds to obtain 12/|F|. This is substantive, non-citation-only reuse and is necessary for the downstream theorem. However, the reused content is a general degree-2 polynomial collision bound, i.e. useful but replaceable known infrastructure, not a new discovery or unusually strong impact, so band1 is appropriate.",
+            "reason_hash": "3d852dca1519c3ae8759e019ffeb9f19bc68ad64869e15a537730f714883951e"
+          }
+        ],
+        "reason": "Only pr-88 is listed as eligible, and the downstream result has verified proof-body use of that exact artifact. The use is meaningful and non-artificial, but it amounts to reusing a known formal infrastructure lemma rather than demonstrating unusually strong downstream impact. No other positive allocation is supported by the allowed evidence, and the remaining reserve should not be spent merely because it exists."
+      },
       "dependencies": [
         "pr-88-06ecc1b9e3ad-4dbda1379290"
       ],
       "report": "reports/pr-1034-22cefa1aa03d-c06093e23d7e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49249553487",
-      "updatedAt": "2026-12-14T09:10:51.952Z",
+      "updatedAt": "2026-12-14T09:10:56.284Z",
       "commentId": 7692294198,
       "needsResume": true
     },
