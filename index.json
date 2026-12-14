@@ -15,13 +15,30 @@
       "title": "Exact Farfalle / Kravatte (Keccak-p[1600, 6]) proving frontier: XOR prefix-reuse soundness, bounded-lane makespan saturation, and chi AND-gate crossover",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "654",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "654",
+        "problem": "keccak-proving",
+        "returned_points": "94",
+        "total_award_budgets": "172775",
+        "total_awarded": "171765",
+        "total_impact_points": "5499",
+        "total_initial_points": "166266",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27731",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1235-966540f13da3-0f6992303d6e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49274976061",
-      "updatedAt": "2026-12-14T18:45:39.916Z",
+      "updatedAt": "2026-12-14T18:45:47.249Z",
       "commentId": 7701337322,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1236-402a99af6948-07adbbf35bc3",
