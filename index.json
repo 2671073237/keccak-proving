@@ -15,6 +15,23 @@
       "title": "Exact diagonal RMFE width is k at every channel count: same-operand square recovery against arbitrary encoder and decoder",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "151600",
+        "total_awarded": "150590",
+        "total_impact_points": "5347",
+        "total_initial_points": "145243",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23648",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-985-df7e8855b462-f8750a043de6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49202020016",
-      "updatedAt": "2026-12-14T03:32:44.259Z",
+      "updatedAt": "2026-12-14T03:32:48.628Z",
       "commentId": 7685690851,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-989-5cb88da01835-58a5417de7a1",
