@@ -15,6 +15,23 @@
       "title": "Exact AND costs in both directions of odd chi cycles: 1599 versus 2397 on 1600 bits, and same-gate injective repair",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "22334",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22458",
+        "problem": "keccak-proving",
+        "returned_points": "4394",
+        "total_award_budgets": "154675",
+        "total_awarded": "153665",
+        "total_impact_points": "5347",
+        "total_initial_points": "148318",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24263",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1052-e5bb1cff89ec-faeab118d81f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223777625",
-      "updatedAt": "2026-12-14T06:28:26.686Z",
+      "updatedAt": "2026-12-14T06:28:31.132Z",
       "commentId": 7689331257,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1053-a81d74e88e4d-e54c5fcf96da",
