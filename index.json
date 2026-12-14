@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exactly 91 products for all 40 Keccak GKR correlations in a paired streaming model",
       "status": "credited",
-      "points": "180",
+      "points": "195",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "593",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "15",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1184-4d56c62ec12f-8d4867a5f731",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "30",
+        "returned_points": "15",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1184-4d56c62ec12f-8d4867a5f731.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:59:14.911Z",
+      "updatedAt": "2026-12-14T14:59:22.756Z",
       "commentId": 7696604129,
       "needsResume": true
     },
