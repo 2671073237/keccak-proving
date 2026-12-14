@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1184-4d56c62ec12f-8d4867a5f731",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 1184,
+      "head": "4d56c62ec12faa46934e4b859cd418c062201fb4",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exactly 91 products for all 40 Keccak GKR correlations in a paired streaming model",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "593",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "593",
+        "problem": "keccak-proving",
+        "returned_points": "33",
+        "total_award_budgets": "168575",
+        "total_awarded": "167520",
+        "total_impact_points": "5469",
+        "total_initial_points": "162051",
+        "total_note_points": "10575",
+        "total_reserved_points": "1055",
+        "total_returned_points": "26876",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1184-4d56c62ec12f-8d4867a5f731",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-709-7dc99fd28a53-e7b0055f09bb",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible excerpt certifies that the shared schedule equals the literal cyclic correlation sums for every requested rotation and unit shift, together with its sparse masks and 94-product count. The downstream proof uses this exact identity for every rotation and offset and transports the attaining machines' optimality to the reference outputs through it. This is a problem-specific correctness bridge supporting the 91-product result, not merely a citation or import. Replacing it would require establishing the corresponding correlation identity",
+            "reason_hash": "87b4a9a88187e13cbbbc2232b627d4cf1bd0e4a28c3316166e17f4a271a9b233"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points, from the existing 45-point attribution reserve. The evidence supports one substantive dependency award, with no demonstrated artificial splitting, circular attribution or duplicate allocation. Return the remaining 15 points to the downstream contributor; leave the upfront payout unchanged and issue no additional or recursively propagated points."
+      },
+      "dependencies": [
+        "pr-709-7dc99fd28a53-e7b0055f09bb"
+      ],
+      "report": "reports/pr-1184-4d56c62ec12f-8d4867a5f731.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
+      "updatedAt": "2026-12-14T14:58:15.821Z",
+      "commentId": 7696604129,
+      "needsResume": true
+    },
+    {
       "id": "pr-1186-1bd8feeb80dc-8ad1fd67bd93",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -79,70 +143,6 @@
       "updatedAt": "2026-12-14T14:56:32.276Z",
       "commentId": 7695976137,
       "needsResume": false
-    },
-    {
-      "id": "pr-1184-4d56c62ec12f-8d4867a5f731",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 1184,
-      "head": "4d56c62ec12faa46934e4b859cd418c062201fb4",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "05a99f553d7919ce0cb8f4b60ce76d6614269d97",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exactly 91 products for all 40 Keccak GKR correlations in a paired streaming model",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "593",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "593",
-        "problem": "keccak-proving",
-        "returned_points": "33",
-        "total_award_budgets": "168575",
-        "total_awarded": "167520",
-        "total_impact_points": "5469",
-        "total_initial_points": "162051",
-        "total_note_points": "10575",
-        "total_reserved_points": "1055",
-        "total_returned_points": "26876",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1184-4d56c62ec12f-8d4867a5f731",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-709-7dc99fd28a53-e7b0055f09bb",
-            "points": "30",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible excerpt certifies that the shared schedule equals the literal cyclic correlation sums for every requested rotation and unit shift, together with its sparse masks and 94-product count. The downstream proof uses this exact identity for every rotation and offset and transports the attaining machines' optimality to the reference outputs through it. This is a problem-specific correctness bridge supporting the 91-product result, not merely a citation or import. Replacing it would require establishing the corresponding correlation identity",
-            "reason_hash": "87b4a9a88187e13cbbbc2232b627d4cf1bd0e4a28c3316166e17f4a271a9b233"
-          }
-        ],
-        "reason": "Award two bands, totaling 30 points, from the existing 45-point attribution reserve. The evidence supports one substantive dependency award, with no demonstrated artificial splitting, circular attribution or duplicate allocation. Return the remaining 15 points to the downstream contributor; leave the upfront payout unchanged and issue no additional or recursively propagated points."
-      },
-      "dependencies": [
-        "pr-709-7dc99fd28a53-e7b0055f09bb"
-      ],
-      "report": "reports/pr-1184-4d56c62ec12f-8d4867a5f731.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:54:53.182Z",
-      "commentId": 7696604129,
-      "needsResume": true
     },
     {
       "id": "pr-1179-a178edc0f68f-14420192e0c7",
