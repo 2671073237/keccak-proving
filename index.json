@@ -15,13 +15,30 @@
       "title": "Exact Sponge-Rate Arity Frontier for Keccak / SHA-3 Merkle Proof & Tree Proving: unique optimality of k=4 (Keccak-256), k=5 (SHAKE128), k=3 (SHA3-512)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "keccak-proving",
+        "returned_points": "95",
+        "total_award_budgets": "170950",
+        "total_awarded": "169940",
+        "total_impact_points": "5499",
+        "total_initial_points": "164441",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27366",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1218-593be59d8639-fd5912042385.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T17:49:27.414Z",
+      "updatedAt": "2026-12-14T17:49:33.439Z",
       "commentId": 7700363182,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1219-44d90ca8f342-1df087658387",
