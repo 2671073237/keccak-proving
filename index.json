@@ -15,6 +15,23 @@
       "title": "Exact parity-zero differential trail frontier of one Keccak-f[1600] round: probability at most 2^-4, attained (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4325",
+        "problem": "keccak-proving",
+        "returned_points": "805",
+        "total_award_budgets": "168725",
+        "total_awarded": "167715",
+        "total_impact_points": "5499",
+        "total_initial_points": "162216",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26921",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1115-654fa27a9e8e-f85d04afbdcc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T15:10:01.087Z",
+      "updatedAt": "2026-12-14T15:10:05.819Z",
       "commentId": 7701994195,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1168-48be3af0cad0-997ce2cafa15",
