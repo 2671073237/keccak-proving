@@ -15,13 +15,30 @@
       "title": "Exact RMFE width for quadratic readouts: width is saved exactly by the polar radical, k - dim radical",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "154200",
+        "total_awarded": "153190",
+        "total_impact_points": "5347",
+        "total_initial_points": "147843",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24168",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1040-9a915d0684e6-8019facd94e9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223777625",
-      "updatedAt": "2026-12-14T06:25:19.285Z",
+      "updatedAt": "2026-12-14T06:25:25.082Z",
       "commentId": 7689342629,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1053-a81d74e88e4d-e54c5fcf96da",
