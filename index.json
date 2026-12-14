@@ -15,6 +15,23 @@
       "title": "Quadratic width cost of a coefficient-systematic binary polynomial packing operand",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "21859",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "21983",
+        "problem": "keccak-proving",
+        "returned_points": "4299",
+        "total_award_budgets": "150975",
+        "total_awarded": "149965",
+        "total_impact_points": "5347",
+        "total_initial_points": "144618",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23523",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-891-c8efd63196f3-2ea15b15db3e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49202020016",
-      "updatedAt": "2026-12-14T03:27:40.945Z",
+      "updatedAt": "2026-12-14T03:27:45.078Z",
       "commentId": 7685519301,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-985-df7e8855b462-f8750a043de6",
