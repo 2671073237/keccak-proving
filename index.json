@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Middle-state opening error bound 12/|E| for the six slot rounds of the leanVM Keccak GKR (I-D step 5)",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "720",
+      "awardBudget": "900",
+      "initialPaid": "720",
+      "impactReserve": "180",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-88-06ecc1b9e3ad-4dbda1379290"
       ],
       "report": "reports/pr-1034-22cefa1aa03d-c06093e23d7e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49249553487",
-      "updatedAt": "2026-12-14T09:09:39.608Z",
+      "updatedAt": "2026-12-14T09:09:44.296Z",
       "commentId": 7692294198,
       "needsResume": true
     },
