@@ -15,6 +15,23 @@
       "title": "Width seven buys nothing for Keccak chi local constraints: exactly 960 constraints, as at width six",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5155",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5155",
+        "problem": "keccak-proving",
+        "returned_points": "935",
+        "total_award_budgets": "152700",
+        "total_awarded": "151690",
+        "total_impact_points": "5347",
+        "total_initial_points": "146343",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23868",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-994-a9f58835cf34-2ff59bb24d08.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49202020016",
-      "updatedAt": "2026-12-14T04:33:26.049Z",
+      "updatedAt": "2026-12-14T04:33:30.156Z",
       "commentId": 7687184318,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1022-96339a81c239-52f2fa72d547",
