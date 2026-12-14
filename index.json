@@ -15,13 +15,30 @@
       "title": "Exact Keccak GKR eq-table complement pairing: antipodal weights multiply to prod a_i(1-a_i) (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "164700",
+        "total_awarded": "163690",
+        "total_impact_points": "5469",
+        "total_initial_points": "158221",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26146",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1153-9d61244c8eed-3e105e33c642.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T12:33:34.574Z",
+      "updatedAt": "2026-12-14T12:33:40.325Z",
       "commentId": 7694599622,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1162-fdac3fcd8c44-e9b3760444db",
