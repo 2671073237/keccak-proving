@@ -15,13 +15,30 @@
       "title": "Keccak theta parity iteration exact: C(theta A)=C+D and theta-squared expansion (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "168875",
+        "total_awarded": "167865",
+        "total_impact_points": "5499",
+        "total_initial_points": "162366",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26951",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1191-a03d43cc12ea-155f3d9789c2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T15:44:18.617Z",
+      "updatedAt": "2026-12-14T15:44:25.074Z",
       "commentId": 7696710305,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1195-88287f1f6f55-7130d5272aa6",
