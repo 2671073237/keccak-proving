@@ -15,13 +15,30 @@
       "title": "Arbitrary nonlinear gates cannot beat ANDs on Keccak chi: exactly 1,600 gates for the full EthLib layer, |S| for any output subset",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "950",
+        "problem": "keccak-proving",
+        "returned_points": "190",
+        "total_award_budgets": "157525",
+        "total_awarded": "156515",
+        "total_impact_points": "5347",
+        "total_initial_points": "151168",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24833",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1089-95082d8db896-a132f6dce0a8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223880668",
-      "updatedAt": "2026-12-14T08:31:29.770Z",
+      "updatedAt": "2026-12-14T08:31:35.083Z",
       "commentId": 7690881813,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-890-77f442053b55-c541f6c9647c",
