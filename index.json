@@ -15,6 +15,23 @@
       "title": "Two affine equations are necessary and sufficient to avoid the Keccak chi layer graph",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5680",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5680",
+        "problem": "keccak-proving",
+        "returned_points": "1040",
+        "total_award_budgets": "163200",
+        "total_awarded": "162190",
+        "total_impact_points": "5469",
+        "total_initial_points": "156721",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25846",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1117-0e8c4799b70c-093bc3628325.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T11:29:29.489Z",
+      "updatedAt": "2026-12-14T11:30:12.208Z",
       "commentId": 7695526893,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1134-b041969370f6-ab99b0a27211",
