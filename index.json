@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi row parity: adaptive parity-query depth exactly 3 versus nonadaptive exactly 5",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1291-48931c37535e-ab8ae26dcb14.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49390701207",
-      "updatedAt": "2026-12-14T22:51:42.579Z",
+      "updatedAt": "2026-12-14T22:51:47.265Z",
       "commentId": 7714056145,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:51:47.265Z"
     },
     {
       "id": "pr-1292-71c1465280fa-4d69b60e3b31",
