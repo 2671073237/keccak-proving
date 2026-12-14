@@ -15,13 +15,30 @@
       "title": "Exact slice-subspace frontier of one Keccak-f[1600] round: theta-rho-pi-chi preserve slice constancy, iota alone destroys it (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4325",
+        "problem": "keccak-proving",
+        "returned_points": "805",
+        "total_award_budgets": "172775",
+        "total_awarded": "171765",
+        "total_impact_points": "5499",
+        "total_initial_points": "166266",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27731",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1234-dbc5c2938a18-d79f218ddedb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49274976061",
-      "updatedAt": "2026-12-14T19:05:50.644Z",
+      "updatedAt": "2026-12-14T19:05:56.589Z",
       "commentId": 7706857858,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1215-27a8b971f282-67f6f4ec77b6",
