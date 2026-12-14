@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Tropical max-plus RMFE packs Keccak chi AND channels iff k<=1: comparability frontier",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1314-203e909f5c4c-303ae1f395b5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49416488489",
-      "updatedAt": "2026-12-14T23:27:05.742Z",
+      "updatedAt": "2026-12-14T23:27:10.015Z",
       "commentId": 7715704972,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T23:27:10.015Z"
     },
     {
       "id": "pr-1309-b8376bb2f7f1-cd434f008ee7",
