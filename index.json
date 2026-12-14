@@ -15,6 +15,23 @@
       "title": "Single-coefficient RMFE width for every nondegenerate symmetric bilinear form: parity-alternating type decides k or k+1",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4055",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4055",
+        "problem": "keccak-proving",
+        "returned_points": "715",
+        "total_award_budgets": "149725",
+        "total_awarded": "148715",
+        "total_impact_points": "5347",
+        "total_initial_points": "143368",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23273",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-927-546b212649b2-94899f03a328.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-14T00:43:46.371Z",
+      "updatedAt": "2026-12-14T00:43:51.001Z",
       "commentId": 7683619850,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-981-d9693569ec68-46de0d2e7c75",
