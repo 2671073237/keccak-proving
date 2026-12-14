@@ -15,13 +15,30 @@
       "title": "Keccak rho offsets exact: FIPS 202 table equals triangular-number generation, all 25 distinct (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "172775",
+        "total_awarded": "171765",
+        "total_impact_points": "5499",
+        "total_initial_points": "166266",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27731",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1276-96ed837f8ca9-5b8e3674417a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49334330409",
-      "updatedAt": "2026-12-14T19:32:26.568Z",
+      "updatedAt": "2026-12-14T19:32:32.773Z",
       "commentId": 7705975596,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1123-d4683d9e4ff5-b4b6b350a0a6",
