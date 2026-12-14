@@ -15,13 +15,30 @@
       "title": "Exact image of Keccak theta displacement: y-independent even-parity states, rank 319 (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "152700",
+        "total_awarded": "151690",
+        "total_impact_points": "5347",
+        "total_initial_points": "146343",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23868",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1026-e1cad976aecc-38264eab496c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49202020016",
-      "updatedAt": "2026-12-14T04:48:09.380Z",
+      "updatedAt": "2026-12-14T04:48:14.288Z",
       "commentId": 7686110519,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1012-d6be21a4ad49-c2f6bfe87471",
