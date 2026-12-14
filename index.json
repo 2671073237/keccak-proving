@@ -15,6 +15,23 @@
       "title": "Bidirectional Keccak chi layer on 5x5 slices costs exactly fifty AND gates per slice",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2450",
+        "problem": "keccak-proving",
+        "returned_points": "490",
+        "total_award_budgets": "164000",
+        "total_awarded": "162990",
+        "total_impact_points": "5469",
+        "total_initial_points": "157521",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26006",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1137-042f806b0aa7-c43a693e86d2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T11:59:06.629Z",
+      "updatedAt": "2026-12-14T11:59:11.965Z",
       "commentId": 7695259601,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1108-56d467d5542d-d669daf4c78d",
