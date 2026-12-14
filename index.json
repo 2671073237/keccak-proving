@@ -15,13 +15,30 @@
       "title": "Exact Keccak-p[1600,n_r] rounds frontier: split/nest with no seam, keccakF = keccakP 24, lambda-linear round derivative independent of round constant (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "163050",
+        "total_awarded": "162040",
+        "total_impact_points": "5469",
+        "total_initial_points": "156571",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25816",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1113-1235c314493b-f06694d4b490.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T11:01:50.458Z",
+      "updatedAt": "2026-12-14T11:01:56.055Z",
       "commentId": 7692232062,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1112-90fc10023b9e-fa176ead90da",
