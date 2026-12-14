@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1184-4d56c62ec12f-8d4867a5f731",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-709-7dc99fd28a53-e7b0055f09bb",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible excerpt certifies that the shared schedule equals the literal cyclic correlation sums for every requested rotation and unit shift, together with its sparse masks and 94-product count. The downstream proof uses this exact identity for every rotation and offset and transports the attaining machines' optimality to the reference outputs through it. This is a problem-specific correctness bridge supporting the 91-product result, not merely a citation or import. Replacing it would require establishing the corresponding correlation identity",
+            "reason_hash": "87b4a9a88187e13cbbbc2232b627d4cf1bd0e4a28c3316166e17f4a271a9b233"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points, from the existing 45-point attribution reserve. The evidence supports one substantive dependency award, with no demonstrated artificial splitting, circular attribution or duplicate allocation. Return the remaining 15 points to the downstream contributor; leave the upfront payout unchanged and issue no additional or recursively propagated points."
+      },
       "dependencies": [
         "pr-709-7dc99fd28a53-e7b0055f09bb"
       ],
       "report": "reports/pr-1184-4d56c62ec12f-8d4867a5f731.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:54:42.743Z",
+      "updatedAt": "2026-12-14T14:54:47.264Z",
       "commentId": 7696604129,
       "needsResume": true
     },
