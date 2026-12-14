@@ -15,6 +15,23 @@
       "title": "Keccak chi layer with up to seven don't-care row patterns: exactly five ANDs per row, no savings",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "775",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "775",
+        "problem": "keccak-proving",
+        "returned_points": "155",
+        "total_award_budgets": "157050",
+        "total_awarded": "156040",
+        "total_impact_points": "5347",
+        "total_initial_points": "150693",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24738",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1082-4e3b1cb4f327-373c21d71b43.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223777625",
-      "updatedAt": "2026-12-14T08:08:53.470Z",
+      "updatedAt": "2026-12-14T08:08:57.791Z",
       "commentId": 7691323732,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1085-18e18783bd22-c8efc52de933",
