@@ -15,13 +15,30 @@
       "title": "KangarooTwelve Sakura framing exact frontier: final node injective, length 8205+32n, collision forces leaf or final collision (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "149725",
+        "total_awarded": "148715",
+        "total_impact_points": "5347",
+        "total_initial_points": "143368",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23273",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-967-a33037e3b3fd-d85275f7613b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-14T01:01:08.728Z",
+      "updatedAt": "2026-12-14T01:01:13.998Z",
       "commentId": 7683885457,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-956-a70618adbed8-b7d6a4858227",
