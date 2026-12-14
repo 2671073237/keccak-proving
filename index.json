@@ -15,6 +15,23 @@
       "title": "Formal XOR-AND circuit lower bound for joint Keccak chi under any private fixed-direction flip: ranks 5, 7, 8 and 9",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "keccak-proving",
+        "returned_points": "160",
+        "total_award_budgets": "170950",
+        "total_awarded": "169940",
+        "total_impact_points": "5499",
+        "total_initial_points": "164441",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27366",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1214-0e5194336bd4-87567066b330.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T16:47:13.019Z",
+      "updatedAt": "2026-12-14T16:47:17.877Z",
       "commentId": 7699933201,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1217-b3a8b41cbe4c-664ceb3d86d8",
