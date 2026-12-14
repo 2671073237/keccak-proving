@@ -15,6 +15,23 @@
       "title": "Affine guessing linearizes Keccak chi^2 and chi^3 at exactly four guesses per row: 1,280 for the full layer",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "75",
+        "points": "4225",
+        "problem": "keccak-proving",
+        "returned_points": "830",
+        "total_award_budgets": "167000",
+        "total_awarded": "165990",
+        "total_impact_points": "5469",
+        "total_initial_points": "160521",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26606",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1176-c14602108000-c2d67fc32a2b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:04:29.656Z",
+      "updatedAt": "2026-12-14T14:04:34.135Z",
       "commentId": 7695832806,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1175-7535559f0337-190cd61b0e24",
