@@ -15,6 +15,23 @@
       "title": "Approximate RMFE width floor: tolerating e wrong output channels still forces 2^k <= 2^d * V(k,e) against arbitrary encoder and decoder",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "keccak-proving",
+        "returned_points": "65",
+        "total_award_budgets": "165350",
+        "total_awarded": "164340",
+        "total_impact_points": "5469",
+        "total_initial_points": "158871",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26276",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1135-81f7b461960e-cc69bac5adc0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T12:59:43.204Z",
+      "updatedAt": "2026-12-14T12:59:47.432Z",
       "commentId": 7693740611,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1031-60f46edd6890-0b1054d54d9f",
