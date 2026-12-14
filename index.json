@@ -15,13 +15,30 @@
       "title": "Binary RMFE decoder is forced: dec after enc is identity, width at least k, equality is an algebra isomorphism (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "163050",
+        "total_awarded": "162040",
+        "total_impact_points": "5469",
+        "total_initial_points": "156571",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25816",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1111-88f3ff9eaf7f-5b173605b4cf.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T10:55:31.061Z",
+      "updatedAt": "2026-12-14T10:55:36.308Z",
       "commentId": 7694347331,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-970-1b6ef40b2b97-e822e63b76e0",
