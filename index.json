@@ -15,6 +15,23 @@
       "title": "Keccak-f[1600] affine chi cuts: exact extremizers and nonattainment across consecutive rounds",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "24309",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "24433",
+        "problem": "keccak-proving",
+        "returned_points": "4789",
+        "total_award_budgets": "159600",
+        "total_awarded": "158590",
+        "total_impact_points": "5469",
+        "total_initial_points": "153121",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25126",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-893-68cdcecf97c2-01d1892cfb6e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49249553487",
-      "updatedAt": "2026-12-14T09:23:28.940Z",
+      "updatedAt": "2026-12-14T09:23:33.058Z",
       "commentId": 7693177389,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1101-4559b692ab9e-7cde9051cbf1",
