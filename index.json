@@ -15,6 +15,23 @@
       "title": "Private-order swap of two Keccak chi layers costs exactly 15 AND gates per row: 4,800 for two full states",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4530",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4530",
+        "problem": "keccak-proving",
+        "returned_points": "810",
+        "total_award_budgets": "150200",
+        "total_awarded": "149190",
+        "total_impact_points": "5347",
+        "total_initial_points": "143843",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23368",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-995-2f034ce741ab-18b6640d7683.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-14T02:07:11.457Z",
+      "updatedAt": "2026-12-14T02:07:15.631Z",
       "commentId": 7684599891,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-988-66e419911573-cedc7bab86a0",
