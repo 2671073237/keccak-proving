@@ -15,6 +15,23 @@
       "title": "Keccak chi layer sign degree exactly 3: no quadratic threshold polynomial separates the graph, cubic does",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "75",
+        "points": "3600",
+        "problem": "keccak-proving",
+        "returned_points": "705",
+        "total_award_budgets": "153575",
+        "total_awarded": "152565",
+        "total_impact_points": "5347",
+        "total_initial_points": "147218",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24043",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1032-b7b27361578b-ce6b1c7148df.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49216109423",
-      "updatedAt": "2026-12-14T05:13:22.349Z",
+      "updatedAt": "2026-12-14T05:13:27.314Z",
       "commentId": 7687685951,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1035-fa4dfb62382b-67a09a9c2861",
