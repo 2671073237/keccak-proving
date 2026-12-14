@@ -15,6 +15,23 @@
       "title": "Non-interactive Fiat-Shamir ROM state-restoration soundness, grinding amplification, completeness, and an attained round-0 rejection rate for Keccak-256 GKR",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "7335",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7415",
+        "problem": "keccak-proving",
+        "returned_points": "1075",
+        "total_award_budgets": "172150",
+        "total_awarded": "171140",
+        "total_impact_points": "5499",
+        "total_initial_points": "165641",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27606",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1219-44d90ca8f342-1df087658387.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T17:55:58.837Z",
+      "updatedAt": "2026-12-14T17:56:03.738Z",
       "commentId": 7700409281,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1231-28c2421c5325-f90e62e89082",
