@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Same-encoder single-functional binary RMFE width is exactly the functional weight |S|, with orthonormal extremal classification",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1241-18938ffff3a4-71138d65974a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49390701207",
-      "updatedAt": "2026-12-14T22:26:12.631Z",
+      "updatedAt": "2026-12-14T22:26:17.822Z",
       "commentId": 7714843012,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:26:17.822Z"
     },
     {
       "id": "pr-1243-1741c6161545-908bdc7d7b26",
