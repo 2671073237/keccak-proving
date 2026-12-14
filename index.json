@@ -15,6 +15,23 @@
       "title": "Exact second-iterate Keccak chi cubic cancellation and trilinear cross-share RMFE width frontier",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1125",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1125",
+        "problem": "keccak-proving",
+        "returned_points": "225",
+        "total_award_budgets": "162725",
+        "total_awarded": "161715",
+        "total_impact_points": "5469",
+        "total_initial_points": "156246",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25751",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1109-f1db4fe22ffe-b5f0b8992a61.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T10:46:43.681Z",
+      "updatedAt": "2026-12-14T10:46:48.297Z",
       "commentId": 7692147137,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1110-8116a80ac3fc-a2d5ba0fee8c",
