@@ -15,13 +15,30 @@
       "title": "Exact algebraic degree of every component of the second Keccak chi iterate: uniformly three, below the composition bound four",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2175",
+        "problem": "keccak-proving",
+        "returned_points": "375",
+        "total_award_budgets": "149725",
+        "total_awarded": "148715",
+        "total_impact_points": "5347",
+        "total_initial_points": "143368",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23273",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-969-600f2fee716a-0d7b935890ee.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178543992",
-      "updatedAt": "2026-12-14T01:19:25.385Z",
+      "updatedAt": "2026-12-14T01:19:30.272Z",
       "commentId": 7683952539,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-988-cab4b8f5620f-f0e9a9a64af0",
