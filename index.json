@@ -15,6 +15,23 @@
       "title": "Private divisor degrees exclude the 48-in-79 and 64-in-107 binary packing profiles",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "25809",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "25933",
+        "problem": "keccak-proving",
+        "returned_points": "5089",
+        "total_award_budgets": "172300",
+        "total_awarded": "171290",
+        "total_impact_points": "5499",
+        "total_initial_points": "165791",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27636",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1220-b052b7303d8f-62306b861a57.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T18:02:24.399Z",
+      "updatedAt": "2026-12-14T18:02:28.767Z",
       "commentId": 7700526341,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1232-e59fec48ec73-d3e790ca1751",
