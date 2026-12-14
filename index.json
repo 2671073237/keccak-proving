@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1097-16d677d49f19-ef408eedc1a4",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-852-1535d4323adf-19cc4eb4565f",
+            "points": "62",
+            "reason_excerpt": "The bounded dependency excerpt establishes that correctness for lists of at most floor(k/4)+1 products forces an additive decoder. The downstream proof directly applies this implication after restricting its supplied decoder to that list bound, supplying the entire sufficiency direction of the sharp cutoff. This is substantive mathematical reuse, not citation-only use or routine infrastructure; replacing it would require reproving the compression-and-extension result. The downstream counterexamples separately establish necessity, so the evidence does not support band3 or indicate artificial sp",
+            "reason_hash": "584b423d933bc78671b4bc6dc42d3b0db3eda99d49ee02fd7f5a73a58cb5bb16"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The remaining 33 points return to the downstream contributor; the upfront payout is unchanged. The demonstrated reuse supports band2 without spending the remaining band merely because it is available."
+      },
       "dependencies": [
         "pr-852-1535d4323adf-19cc4eb4565f"
       ],
       "report": "reports/pr-1097-16d677d49f19-ef408eedc1a4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49249553487",
-      "updatedAt": "2026-12-14T09:05:02.981Z",
+      "updatedAt": "2026-12-14T09:05:07.306Z",
       "commentId": 7691456706,
       "needsResume": true
     },
