@@ -15,13 +15,30 @@
       "title": "Private-block-count Keccak state and digest selection costs exactly n*(b-1) AND gates: 1,600*(b-1) full state, 256*(b-1) digest",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "150750",
+        "total_awarded": "149740",
+        "total_impact_points": "5347",
+        "total_initial_points": "144393",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23478",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1007-258f1ef70ab5-ca0835e6cf6b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49202020016",
-      "updatedAt": "2026-12-14T03:13:51.032Z",
+      "updatedAt": "2026-12-14T03:13:56.851Z",
       "commentId": 7685388538,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1006-4fd2f0bc0ff5-dc0b15ee3d09",
