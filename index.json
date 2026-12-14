@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact MCGe lower bound for joint Keccak chi under a private three-bit flip",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1101-4559b692ab9e-bff34b9ed208.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49254035614",
-      "updatedAt": "2026-12-14T09:54:06.566Z",
+      "updatedAt": "2026-12-14T09:54:10.320Z",
       "commentId": 7692683123,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1101-4559b692ab9e-c5b81d79bb7b",
