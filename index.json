@@ -15,13 +15,30 @@
       "title": "Exact Keccak chi row dynamics: order 4, fixed rows exactly the constants (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "166675",
+        "total_awarded": "165665",
+        "total_impact_points": "5469",
+        "total_initial_points": "160196",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26541",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1173-f55ab0d583fc-8c1cf0fbf8e3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T13:57:39.107Z",
+      "updatedAt": "2026-12-14T13:57:45.352Z",
       "commentId": 7695339599,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1176-c14602108000-c2d67fc32a2b",
