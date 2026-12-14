@@ -15,6 +15,23 @@
       "title": "Formal MCGe lower bound: chi together with chi under a private consecutive three-bit flip needs at least nine AND gates",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "168875",
+        "total_awarded": "167865",
+        "total_impact_points": "5499",
+        "total_initial_points": "162366",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26951",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1187-7ebb7092e3b1-2e31a444a37b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T15:33:07.420Z",
+      "updatedAt": "2026-12-14T15:33:11.942Z",
       "commentId": 7696809799,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1194-cdaaf4c8d89d-5e748680ac1d",
