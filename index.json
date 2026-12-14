@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The stable Keccak GKR field table, exactly budgeted: buffer sizes, fold-round count and per-proof table traffic",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "previously rejected content cannot receive a fresh adjudication",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1123-274135383c37-8e33b8bc911f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T16:18:01.577Z",
+      "updatedAt": "2026-12-14T16:18:06.247Z",
       "commentId": 7705051351,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1205-c9f47c65e3e1-dffb1ede1d09",
