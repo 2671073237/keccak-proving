@@ -15,13 +15,30 @@
       "title": "Keccak GKR eq table support is exactly the Boolean-coordinate subcube: 2^(n-k) nonzero weights, sum 1",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "155300",
+        "total_awarded": "154290",
+        "total_impact_points": "5347",
+        "total_initial_points": "148943",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24388",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1018-b21bef0140fe-2061678908bc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223777625",
-      "updatedAt": "2026-12-14T07:09:04.592Z",
+      "updatedAt": "2026-12-14T07:09:10.088Z",
       "commentId": 7690290628,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1076-9977ab15aa10-20cdcda3fd51",
