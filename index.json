@@ -15,6 +15,23 @@
       "title": "Exact d-share masked Keccak chi complexity: GF(2) vs |K|>=3 separation, 5-vs-4 TI transition, and sub-additive 5,600-AND EthLib.chi gadgets",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1900",
+        "problem": "keccak-proving",
+        "returned_points": "380",
+        "total_award_budgets": "150425",
+        "total_awarded": "149415",
+        "total_impact_points": "5347",
+        "total_initial_points": "144068",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "23413",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-973-8bac63342c20-66d644e6a785.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49178657391",
-      "updatedAt": "2026-12-14T02:17:35.264Z",
+      "updatedAt": "2026-12-14T02:17:39.466Z",
       "commentId": 7684781121,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-990-c14a7696fdec-acc8fc972019",
