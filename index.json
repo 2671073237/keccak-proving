@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1034-22cefa1aa03d-c06093e23d7e",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 1034,
+      "head": "22cefa1aa03d3c780e312b1561f00897f2400fc5",
+      "wallet": "0x022A062C47AD154A548e981eFd2Ca5Afa3A51619",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Middle-state opening error bound 12/|E| for the six slot rounds of the leanVM Keccak GKR (I-D step 5)",
+      "status": "credited",
+      "points": "720",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "720",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "720",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "159375",
+        "total_awarded": "158090",
+        "total_impact_points": "5347",
+        "total_initial_points": "152743",
+        "total_note_points": "10575",
+        "total_reserved_points": "1285",
+        "total_returned_points": "24928",
+        "transferable": false
+      },
+      "awardBudget": "900",
+      "initialPaid": "720",
+      "impactReserve": "180",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1034-22cefa1aa03d-c06093e23d7e",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-88-06ecc1b9e3ad-4dbda1379290",
+            "points": "60",
+            "reason_excerpt": "The downstream proof body directly uses the credited pr-88 result in the escape lemma: it instantiates Contribution.result at degree 2 to bound the per-round Schwartz-Zippel escape by 2/|F|, and this bound is applied across the six middle-state rounds to obtain 12/|F|. This is substantive, non-citation-only reuse and is necessary for the downstream theorem. However, the reused content is a general degree-2 polynomial collision bound, i.e. useful but replaceable known infrastructure, not a new discovery or unusually strong impact, so band1 is appropriate.",
+            "reason_hash": "3d852dca1519c3ae8759e019ffeb9f19bc68ad64869e15a537730f714883951e"
+          }
+        ],
+        "reason": "Only pr-88 is listed as eligible, and the downstream result has verified proof-body use of that exact artifact. The use is meaningful and non-artificial, but it amounts to reusing a known formal infrastructure lemma rather than demonstrating unusually strong downstream impact. No other positive allocation is supported by the allowed evidence, and the remaining reserve should not be spent merely because it exists."
+      },
+      "dependencies": [
+        "pr-88-06ecc1b9e3ad-4dbda1379290"
+      ],
+      "report": "reports/pr-1034-22cefa1aa03d-c06093e23d7e.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49249553487",
+      "updatedAt": "2026-12-14T09:15:30.576Z",
+      "commentId": 7692294198,
+      "needsResume": true
+    },
+    {
       "id": "pr-893-68cdcecf97c2-01d1892cfb6e",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -86,70 +150,6 @@
       "updatedAt": "2026-12-14T09:12:27.411Z",
       "commentId": 7691456706,
       "needsResume": false
-    },
-    {
-      "id": "pr-1034-22cefa1aa03d-c06093e23d7e",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 1034,
-      "head": "22cefa1aa03d3c780e312b1561f00897f2400fc5",
-      "wallet": "0x022A062C47AD154A548e981eFd2Ca5Afa3A51619",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "e204198e7189fc48569d4cdd5b3ca55501d00057",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Middle-state opening error bound 12/|E| for the six slot rounds of the leanVM Keccak GKR (I-D step 5)",
-      "status": "credited",
-      "points": "720",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "720",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "720",
-        "problem": "keccak-proving",
-        "returned_points": "0",
-        "total_award_budgets": "159375",
-        "total_awarded": "158090",
-        "total_impact_points": "5347",
-        "total_initial_points": "152743",
-        "total_note_points": "10575",
-        "total_reserved_points": "1285",
-        "total_returned_points": "24928",
-        "transferable": false
-      },
-      "awardBudget": "900",
-      "initialPaid": "720",
-      "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1034-22cefa1aa03d-c06093e23d7e",
-        "status": "provisional",
-        "budget": 180,
-        "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-88-06ecc1b9e3ad-4dbda1379290",
-            "points": "60",
-            "reason_excerpt": "The downstream proof body directly uses the credited pr-88 result in the escape lemma: it instantiates Contribution.result at degree 2 to bound the per-round Schwartz-Zippel escape by 2/|F|, and this bound is applied across the six middle-state rounds to obtain 12/|F|. This is substantive, non-citation-only reuse and is necessary for the downstream theorem. However, the reused content is a general degree-2 polynomial collision bound, i.e. useful but replaceable known infrastructure, not a new discovery or unusually strong impact, so band1 is appropriate.",
-            "reason_hash": "3d852dca1519c3ae8759e019ffeb9f19bc68ad64869e15a537730f714883951e"
-          }
-        ],
-        "reason": "Only pr-88 is listed as eligible, and the downstream result has verified proof-body use of that exact artifact. The use is meaningful and non-artificial, but it amounts to reusing a known formal infrastructure lemma rather than demonstrating unusually strong downstream impact. No other positive allocation is supported by the allowed evidence, and the remaining reserve should not be spent merely because it exists."
-      },
-      "dependencies": [
-        "pr-88-06ecc1b9e3ad-4dbda1379290"
-      ],
-      "report": "reports/pr-1034-22cefa1aa03d-c06093e23d7e.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49249553487",
-      "updatedAt": "2026-12-14T09:11:02.096Z",
-      "commentId": 7692294198,
-      "needsResume": true
     },
     {
       "id": "pr-1077-b35389649ad2-5330bba9bf03",
