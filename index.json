@@ -15,13 +15,30 @@
       "title": "Exact chi row-width fiber law: odd width inverts by the truncated series, even width fibers are 0, 1, 2 or 3 by parity class",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "170950",
+        "total_awarded": "169940",
+        "total_impact_points": "5499",
+        "total_initial_points": "164441",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "27366",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-793-3846d9f3ce60-ecaf6a42889f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T17:03:19.227Z",
+      "updatedAt": "2026-12-14T17:03:25.635Z",
       "commentId": 7705295872,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1217-b3a8b41cbe4c-664ceb3d86d8",
