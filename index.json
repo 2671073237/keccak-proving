@@ -15,6 +15,23 @@
       "title": "Chi erases column parity: every input and output parity plane occur together through one Keccak chi layer",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "168350",
+        "total_awarded": "167340",
+        "total_impact_points": "5469",
+        "total_initial_points": "161871",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26876",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1177-01b6e4602ae2-ee7893612d90.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:28:20.566Z",
+      "updatedAt": "2026-12-14T14:28:25.653Z",
       "commentId": 7695733282,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1183-21085fde6542-dd06171b5773",
