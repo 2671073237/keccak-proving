@@ -15,13 +15,30 @@
       "title": "Exact affine-approximation frontier of one Keccak round output bit: every affine approximator errs on at least one quarter of all states",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2825",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2825",
+        "problem": "keccak-proving",
+        "returned_points": "505",
+        "total_award_budgets": "165350",
+        "total_awarded": "164340",
+        "total_impact_points": "5469",
+        "total_initial_points": "158871",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26276",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1136-0e873aac738c-6912b46a0869.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T13:01:14.532Z",
+      "updatedAt": "2026-12-14T13:01:20.130Z",
       "commentId": 7694856102,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1135-81f7b461960e-cc69bac5adc0",
