@@ -15,13 +15,30 @@
       "title": "Nonlinear compression of the 38,400 Keccak trace defects: exact degree frontier m*d*D, quadratic compression breaks the nine-address-variable floor",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "169100",
+        "total_awarded": "168090",
+        "total_impact_points": "5499",
+        "total_initial_points": "162591",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26996",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-858-d45e5bcb68af-ee375f186c0b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49272113172",
-      "updatedAt": "2026-12-14T16:10:41.746Z",
+      "updatedAt": "2026-12-14T16:10:47.274Z",
       "commentId": 7702810727,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1204-fc5345197dd3-5352b8dbc60b",
