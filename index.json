@@ -15,6 +15,23 @@
       "title": "A mixing minimum-width binary operand forces superlinear RMFE width on the other",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "23759",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23883",
+        "problem": "keccak-proving",
+        "returned_points": "4679",
+        "total_award_budgets": "157525",
+        "total_awarded": "156515",
+        "total_impact_points": "5347",
+        "total_initial_points": "151168",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "24833",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-890-77f442053b55-c541f6c9647c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49223880668",
-      "updatedAt": "2026-12-14T08:30:00.239Z",
+      "updatedAt": "2026-12-14T08:30:04.739Z",
       "commentId": 7691418146,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1081-99861d166d5f-89292ebbf539",
