@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1126-ddd5b8a4dccb-30632bb0f237",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 1126,
+      "head": "ddd5b8a4dccb17fcad196b27c117b1bb4d3b6347",
+      "wallet": "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Eight don't-care row patterns do save an AND gate: the seven-pattern threshold of credited pr-1082 is sharp, exactly 4n for each product coset",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-1082-4e3b1cb4f327-373c21d71b43"
+      ],
+      "report": "reports/pr-1126-ddd5b8a4dccb-30632bb0f237.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
+      "updatedAt": "2026-12-14T11:36:21.964Z",
+      "commentId": 7692964638,
+      "needsResume": true
+    },
+    {
       "id": "pr-1134-b041969370f6-ab99b0a27211",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -183,31 +208,6 @@
       "updatedAt": "2026-12-14T11:21:05.383Z",
       "commentId": 7693108945,
       "needsResume": false
-    },
-    {
-      "id": "pr-1126-ddd5b8a4dccb-30632bb0f237",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 1126,
-      "head": "ddd5b8a4dccb17fcad196b27c117b1bb4d3b6347",
-      "wallet": "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Eight don't-care row patterns do save an AND gate: the seven-pattern threshold of credited pr-1082 is sharp, exactly 4n for each product coset",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-1082-4e3b1cb4f327-373c21d71b43"
-      ],
-      "report": "reports/pr-1126-ddd5b8a4dccb-30632bb0f237.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49265868483",
-      "updatedAt": "2026-12-14T11:20:22.849Z",
-      "commentId": 7692964638,
-      "needsResume": true
     },
     {
       "id": "pr-1125-ab938d165b5e-000a9510ddac",
