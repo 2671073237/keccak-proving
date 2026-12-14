@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact transparency order of the Keccak chi row: maximum 135/31 uniquely at the full mask, cyclic-interval dichotomy 768 vs 832",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1292-71c1465280fa-4d69b60e3b31.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49390701207",
-      "updatedAt": "2026-12-14T22:55:39.484Z",
+      "updatedAt": "2026-12-14T22:55:44.050Z",
       "commentId": 7715095344,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T22:55:44.050Z"
     },
     {
       "id": "pr-1296-3bf46ae2d468-ed2bac89be72",
