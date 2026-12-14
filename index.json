@@ -15,6 +15,23 @@
       "title": "Inverse-prefix transport gives 1,684 AND gates for nine Keccak steps and bounds through thirteen",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "25109",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "25233",
+        "problem": "keccak-proving",
+        "returned_points": "4949",
+        "total_award_budgets": "161750",
+        "total_awarded": "160740",
+        "total_impact_points": "5469",
+        "total_initial_points": "155271",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "25556",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1080-3468c34e35f3-bcd315ee464b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49254035614",
-      "updatedAt": "2026-12-14T10:16:48.218Z",
+      "updatedAt": "2026-12-14T10:16:53.819Z",
       "commentId": 7694091469,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1102-7c610eb89b4b-22569ce9849a",
