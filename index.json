@@ -15,6 +15,23 @@
       "title": "Exact coordinate guess-and-determine linearization budget for one Keccak-f[1600] round: 1,537 guessed bits, 63 can stay free (formal)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4175",
+        "problem": "keccak-proving",
+        "returned_points": "775",
+        "total_award_budgets": "168200",
+        "total_awarded": "167190",
+        "total_impact_points": "5469",
+        "total_initial_points": "161721",
+        "total_note_points": "10575",
+        "total_reserved_points": "1010",
+        "total_returned_points": "26846",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1100-b5a1e934bdb7-e8f253a93556.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49266334566",
-      "updatedAt": "2026-12-14T14:21:47.291Z",
+      "updatedAt": "2026-12-14T14:21:52.234Z",
       "commentId": 7701219012,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1178-2bef4c7ece63-9a482aaca1fb",
