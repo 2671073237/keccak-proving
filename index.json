@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bilinear channel AND rank is exactly k: linear mixing saves no multiplication, optimizers are coordinate products",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1265-e6ae035172e0-e91730e46f48.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49422322612",
-      "updatedAt": "2026-12-15T01:04:15.698Z",
+      "updatedAt": "2026-12-15T01:04:20.186Z",
       "commentId": 7718969978,
       "githubAuthorId": 280417158,
       "prCreatedAt": "2026-12-14T15:02:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T01:04:20.186Z"
     },
     {
       "id": "pr-1123-7a9b93923250-74392ca178d7",
