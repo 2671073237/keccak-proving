@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact second-order nonlinearity of the inverse Keccak chi row: distance to quadratics is 4 exactly for singleton and cyclic distance-2 masks, 6 otherwise",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1357-db45c47df064-b990d0a33d91.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49421904532",
-      "updatedAt": "2026-12-15T00:33:51.426Z",
+      "updatedAt": "2026-12-15T00:33:55.433Z",
       "commentId": 7717716409,
       "githubAuthorId": 280568489,
       "prCreatedAt": "2026-12-14T15:30:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T00:33:55.433Z"
     },
     {
       "id": "pr-1302-a60660f29fb4-e6b6dc5fd4e6",
